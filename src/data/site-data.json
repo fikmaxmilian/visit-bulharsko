@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026112701,
+      "type": "post",
+      "slug": "vanocni-trhy-sofie-plovdiv-2026",
+      "path": "/vanocni-trhy-sofie-plovdiv-2026/",
+      "title": "Vánoční trhy v Sofii a Plovdivu jsou otevřené",
+      "excerpt": "V Sofii a Plovdivu už začala vánoční tržní sezona. Hlavní akce potrvají do konce prosince, plovdivský trh až do 3. ledna 2027.",
+      "date": "2026-11-27T00:00:00",
+      "modified": "2026-11-27T13:00:00+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Vánoční trhy v Sofii a Plovdivu 2026",
+        "description": "Vánoční trhy v Sofii a Plovdivu jsou otevřené. Přehled termínů, otevírací doby a praktických informací pro adventní cestu."
+      },
+      "content": "<p>V Bulharsku začala vánoční tržní sezona. Dvě hlavní akce v Sofii i centrální trh v Plovdivu už přivítaly návštěvníky a další města se přidávají na přelomu listopadu a prosince. Pro české cestovatele jde o možnost spojit zimní návštěvu Bulharska s adventním programem mimo hlavní letní sezonu.</p>\n<h2>Dva vánoční trhy v centru Sofie</h2>\n<p>Německý vánoční trh v Městské zahradě před Národním divadlem Ivana Vazova je otevřený denně do 21. prosince. Letošní šestnáctý ročník nabízí kromě stánků také dětský kolotoč, gastronomické dílny a výtvarný program. Poloha v historickém centru usnadňuje spojení návštěvy trhu s prohlídkou hlavních sofijských památek.</p>\n<p>Větší Sofia Christmas Fest se koná v parku před Národním palácem kultury, známým pod zkratkou NDK. Festival potrvá do 28. prosince a otevřeno má každý den od 11:00 do 22:00. Součástí areálu je kluziště o rozloze 320 metrů čtverečních, které funguje denně od 11:00 do 23:00. Bruslí se ve 45minutových blocích začínajících každou celou hodinu; vybavení je možné půjčit na místě.</p>\n<p>Sofie se zároveň umístila třetí v hlasování cestovatelů o evropské vánoční trhy pro rok 2027. Výsledek je dobrým vodítkem k popularitě akce, nikoli zárukou volnější kapacity. Večer a o víkendech je proto rozumné počítat s větším počtem návštěvníků.</p>\n<h2>Plovdiv nabízí program až do ledna</h2>\n<p>Akce Vánoce v Plovdivu probíhá na Centrálním náměstí před hlavní poštou. Otevřená je denně od 10:00 do 22:00 a skončí 3. ledna 2027. Mezi hlavní atrakce patří dvoupatrový kolotoč a skluzavka pro jízdu na saních bez sněhu. Trh tak může být praktickou zastávkou i pro návštěvníky, kteří do města přijedou až mezi svátky.</p>\n<h2>Co vědět před cestou</h2>\n<p>Bulharsko letos prožívá první vánoční sezonu po zavedení eura, takže ceny ve stáncích a vstupné jsou uváděny v eurech. U placených atrakcí je vhodné ověřit cenu a dostupnost přímo na místě, protože program i provoz se mohou měnit podle počasí a vytížení.</p>\n<p>V Sofii jsou oba hlavní areály dostupné městskou dopravou a leží v širším centru. Při večerní návštěvě se vyplatí teplé oblečení a obuv vhodná na mokrý nebo namrzlý povrch. Aktuální otevírací dobu doporučujeme před odchodem zkontrolovat u pořadatele, zejména během svátků.</p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241797",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026101401,
       "type": "post",
       "slug": "borovec-prvni-snih-dest-silny-vitr-rijen-2026",

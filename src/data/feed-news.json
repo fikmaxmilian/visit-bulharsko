@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-14T11:47:39.836469+00:00",
+  "generatedAt": "2026-11-27T12:00:42.304877+00:00",
   "mode": "fast-news-drafts",
   "policy": "External RSS is used only as source material. Publish short Czech own-words fast news with clear travel impact. No FAQ or mandatory image for fast updates.",
   "items": [
@@ -10,22 +10,21 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Snowfall Reaches Borovets, Bulgaria Braces for Rain and Strong Winds on Wednesday",
-      "excerpt": "Snow began falling at Bulgaria’s oldest winter resort, Borovets, where the temperature was 0°C shortly before 4:00 p.m. on Tuesday. ...",
-      "originalTitle": "Snowfall Reaches Borovets, Bulgaria Braces for Rain and Strong Winds on Wednesday",
-      "originalExcerpt": "Snow began falling at Bulgaria’s oldest winter resort, Borovets, where the temperature was 0°C shortly before 4:00 p.m. on Tuesday. ...",
-      "link": "https://www.novinite.com/view_news.php?id=241041",
-      "published": "2026-10-13T17:00:00+02:00",
-      "guid": "241041",
-      "relevanceScore": 15,
+      "title": "Bulgaria's Christmas Markets Open as Sofia Takes Third Place in Europe",
+      "excerpt": "Bulgaria's Christmas market season is under way. On Wednesday, the Bulgarian capital came third in a European traveler vote on the continent's best holiday markets. Sofia's two main markets and the central market in Plov",
+      "originalTitle": "Bulgaria's Christmas Markets Open as Sofia Takes Third Place in Europe",
+      "originalExcerpt": "Bulgaria's Christmas market season is under way. On Wednesday, the Bulgarian capital came third in a European traveler vote on the continent's best holiday markets. Sofia's two main markets and the central market in Plovdiv are already open and several other cities will open theirs this weekend or early next week....",
+      "link": "https://www.novinite.com/view_news.php?id=241797",
+      "published": "2026-11-26T11:17:00+02:00",
+      "guid": "241797",
+      "relevanceScore": 11,
       "relevanceKeywords": [
-        "borovets",
-        "resort",
-        "snow",
-        "rain"
+        "sofia",
+        "plovdiv",
+        "holiday"
       ],
       "excludedSignals": [],
-      "editorialAngle": "počasí / bezpečnost",
+      "editorialAngle": "praktická aktualita",
       "fastNewsDraft": {
         "decision": "draft",
         "slug": "",
@@ -35,182 +34,9 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241041"
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=241797"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Snowfall Reaches Borovets, Bulgaria Braces for Rain and Strong Winds on Wednesday\nPodklad: Snow began falling at Bulgaria’s oldest winter resort, Borovets, where the temperature was 0°C shortly before 4:00 p.m. on Tuesday. ...\nOdkaz: https://www.novinite.com/view_news.php?id=241041"
-    },
-    {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgarian Border Police Rescue Sailors in Two Black Sea Operations",
-      "excerpt": "Bulgarian border police rescued the crew of the drone-damaged Chelsea-3 in a dangerous overnight operation in extremely rough seas, Interior Minister Ivan Demerdzhiev said. The border police vessel 514, Burgas, and its n",
-      "originalTitle": "Bulgarian Border Police Rescue Sailors in Two Black Sea Operations",
-      "originalExcerpt": "Bulgarian border police rescued the crew of the drone-damaged Chelsea-3 in a dangerous overnight operation in extremely rough seas, Interior Minister Ivan Demerdzhiev said. The border police vessel 514, Burgas, and its nine-member crew carried out the rescue despite sea conditions exceeding Sea State 3. The vessel left the port of Varna at 2:45 a....",
-      "link": "https://www.novinite.com/view_news.php?id=241030",
-      "published": "2026-10-13T14:41:34+02:00",
-      "guid": "241030",
-      "relevanceScore": 19,
-      "relevanceKeywords": [
-        "varna",
-        "burgas",
-        "black sea",
-        "border",
-        "port"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "hranice / pravidla cestování",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241030"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgarian Border Police Rescue Sailors in Two Black Sea Operations\nPodklad: Bulgarian border police rescued the crew of the drone-damaged Chelsea-3 in a dangerous overnight operation in extremely rough seas, Interior Minister Ivan Demerdzhiev said. The border police vessel 514, Burgas, and its nine-member crew carried out the rescue despite sea conditions exceeding Sea State 3. The vessel left the port of Varna at 2:45 a....\nOdkaz: https://www.novinite.com/view_news.php?id=241030"
-    },
-    {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "HS DIGNITY Identified as Ship Sunk Off Bulgaria’s Black Sea Coast",
-      "excerpt": "The Guinea-Bissau-flagged general cargo ship HS DIGNITY sank east of the village of Krapets after being hit in a military attack, Maritime.bg reported, citing its sources. Four crew members rescued from the vessel were t",
-      "originalTitle": "HS DIGNITY Identified as Ship Sunk Off Bulgaria’s Black Sea Coast",
-      "originalExcerpt": "The Guinea-Bissau-flagged general cargo ship HS DIGNITY sank east of the village of Krapets after being hit in a military attack, Maritime.bg reported, citing its sources. Four crew members rescued from the vessel were transferred to the Saint Kitts and Nevis-flagged AZOV CONCORD, which had initially been mistakenly identified as the second merchant ship struck....",
-      "link": "https://www.novinite.com/view_news.php?id=241028",
-      "published": "2026-10-13T13:36:26+02:00",
-      "guid": "241028",
-      "relevanceScore": 9,
-      "relevanceKeywords": [
-        "black sea",
-        "coast"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "turismus / pobřeží",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241028"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: HS DIGNITY Identified as Ship Sunk Off Bulgaria’s Black Sea Coast\nPodklad: The Guinea-Bissau-flagged general cargo ship HS DIGNITY sank east of the village of Krapets after being hit in a military attack, Maritime.bg reported, citing its sources. Four crew members rescued from the vessel were transferred to the Saint Kitts and Nevis-flagged AZOV CONCORD, which had initially been mistakenly identified as the second merchant ship struck....\nOdkaz: https://www.novinite.com/view_news.php?id=241028"
-    },
-    {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Byala Fishermen Fear for Safety After Black Sea Drone Strikes",
-      "excerpt": "Fishermen in the seaside town of Byala are worried about their safety and ability to continue working after ships were struck near Bulgaria’s territorial waters, with local fisherman Petar Lukov saying the incidents occu",
-      "originalTitle": "Byala Fishermen Fear for Safety After Black Sea Drone Strikes",
-      "originalExcerpt": "Fishermen in the seaside town of Byala are worried about their safety and ability to continue working after ships were struck near Bulgaria’s territorial waters, with local fisherman Petar Lukov saying the incidents occurred in the same area where they operate, BNR reported. “Everyone is worried. No one knows how we will continue working after these strikes on ships....",
-      "link": "https://www.novinite.com/view_news.php?id=241027",
-      "published": "2026-10-13T13:34:22+02:00",
-      "guid": "241027",
-      "relevanceScore": 10,
-      "relevanceKeywords": [
-        "black sea",
-        "seaside"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "turismus / pobřeží",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241027"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Byala Fishermen Fear for Safety After Black Sea Drone Strikes\nPodklad: Fishermen in the seaside town of Byala are worried about their safety and ability to continue working after ships were struck near Bulgaria’s territorial waters, with local fisherman Petar Lukov saying the incidents occurred in the same area where they operate, BNR reported. “Everyone is worried. No one knows how we will continue working after these strikes on ships....\nOdkaz: https://www.novinite.com/view_news.php?id=241027"
-    },
-    {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Radev Confronted the Russian Ambassador Over Drone Strikes Near Bulgarian Coast",
-      "excerpt": "Bulgarian Prime Minister Rumen Radev met with Russian Ambassador Eleonora Mitrofanova at the Council of Ministers on Tuesday to discuss drone attacks on two commercial vessels near Bulgaria’s Black Sea coast, saying that",
-      "originalTitle": "Radev Confronted the Russian Ambassador Over Drone Strikes Near Bulgarian Coast",
-      "originalExcerpt": "Bulgarian Prime Minister Rumen Radev met with Russian Ambassador Eleonora Mitrofanova at the Council of Ministers on Tuesday to discuss drone attacks on two commercial vessels near Bulgaria’s Black Sea coast, saying that although the drones’ origin had not been conclusively established, the outcome of the strikes benefited Russia. The meeting followed an extraordinary statement by Radev and an emergency gathering of the security services over the attacks on the CHELSEA 3 and another vessel reported to have sunk near Krapets. The talks lasted less than an hour, Nova TV reported....",
-      "link": "https://www.novinite.com/view_news.php?id=241024",
-      "published": "2026-10-13T12:39:41+02:00",
-      "guid": "241024",
-      "relevanceScore": 9,
-      "relevanceKeywords": [
-        "black sea",
-        "coast"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "turismus / pobřeží",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241024"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Radev Confronted the Russian Ambassador Over Drone Strikes Near Bulgarian Coast\nPodklad: Bulgarian Prime Minister Rumen Radev met with Russian Ambassador Eleonora Mitrofanova at the Council of Ministers on Tuesday to discuss drone attacks on two commercial vessels near Bulgaria’s Black Sea coast, saying that although the drones’ origin had not been conclusively established, the outcome of the strikes benefited Russia. The meeting followed an extraordinary statement by Radev and an emergency gathering of the security services over the attacks on the CHELSEA 3 and another vessel reported to have sunk near Krapets. The talks lasted less than an hour, Nova TV reported....\nOdkaz: https://www.novinite.com/view_news.php?id=241024"
-    },
-    {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Eleven Sailors Missing After Black Sea Drone Attack Near Krapets",
-      "excerpt": "Eleven crew members of the merchant ship AZOV CONCORD are missing and five have been rescued after the vessel was reported struck 17 miles east of Krapets, while three sailors evacuated from the CHELSEA 3 were hospitaliz",
-      "originalTitle": "Eleven Sailors Missing After Black Sea Drone Attack Near Krapets",
-      "originalExcerpt": "Eleven crew members of the merchant ship AZOV CONCORD are missing and five have been rescued after the vessel was reported struck 17 miles east of Krapets, while three sailors evacuated from the CHELSEA 3 were hospitalized in Varna, Bulgarian officials said Tuesday. Most of the AZOV CONCORD crew are Syrian nationals, while three are Egyptian, Lyubomir Nikolov, chief secretary of the Interior Ministry, told a briefing in Varna. Earlier, Dobrich Regional Governor Ruslan Tomov said 11 crew members were missing. ...",
-      "link": "https://www.novinite.com/view_news.php?id=241023",
-      "published": "2026-10-13T11:39:03+02:00",
-      "guid": "241023",
-      "relevanceScore": 9,
-      "relevanceKeywords": [
-        "varna",
-        "black sea"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "turismus / pobřeží",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241023"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Eleven Sailors Missing After Black Sea Drone Attack Near Krapets\nPodklad: Eleven crew members of the merchant ship AZOV CONCORD are missing and five have been rescued after the vessel was reported struck 17 miles east of Krapets, while three sailors evacuated from the CHELSEA 3 were hospitalized in Varna, Bulgarian officials said Tuesday. Most of the AZOV CONCORD crew are Syrian nationals, while three are Egyptian, Lyubomir Nikolov, chief secretary of the Interior Ministry, told a briefing in Varna. Earlier, Dobrich Regional Governor Ruslan Tomov said 11 crew members were missing. ...\nOdkaz: https://www.novinite.com/view_news.php?id=241023"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgaria's Christmas Markets Open as Sofia Takes Third Place in Europe\nPodklad: Bulgaria's Christmas market season is under way. On Wednesday, the Bulgarian capital came third in a European traveler vote on the continent's best holiday markets. Sofia's two main markets and the central market in Plovdiv are already open and several other cities will open theirs this weekend or early next week....\nOdkaz: https://www.novinite.com/view_news.php?id=241797"
     },
     {
       "source": "The Sofia Globe",
@@ -219,20 +45,20 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria issues weather warnings for July 9 over forecast high temperatures, strong winds",
-      "excerpt": "Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for several districts for July 9 because",
-      "originalTitle": "Bulgaria issues weather warnings for July 9 over forecast high temperatures, strong winds",
-      "originalExcerpt": "Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for several districts for July 9 because",
-      "link": "https://sofiaglobe.com/2025/07/08/bulgaria-issues-weather-warnings-for-july-9-over-forecast-high-temperatures-strong-winds/",
-      "published": "2025-07-08T11:15:33+00:00",
-      "guid": "https://sofiaglobe.com/?p=124155",
-      "relevanceScore": 10,
+      "title": "KLM to operate Sofia – Amsterdam direct flights from March 28 2027",
+      "excerpt": "For the first time, Dutch national carrier KLM will operate direct flights between Sofia and Amsterdam, with services scheduled to",
+      "originalTitle": "KLM to operate Sofia – Amsterdam direct flights from March 28 2027",
+      "originalExcerpt": "For the first time, Dutch national carrier KLM will operate direct flights between Sofia and Amsterdam, with services scheduled to",
+      "link": "https://sofiaglobe.com/2026/11/24/klm-to-operate-sofia-amsterdam-direct-flights-from-march-2027/",
+      "published": "2026-11-24T13:16:33+00:00",
+      "guid": "https://sofiaglobe.com/?p=129962",
+      "relevanceScore": 9,
       "relevanceKeywords": [
-        "weather",
-        "warning"
+        "sofia",
+        "flights"
       ],
       "excludedSignals": [],
-      "editorialAngle": "počasí / bezpečnost",
+      "editorialAngle": "doprava / lety",
       "fastNewsDraft": {
         "decision": "draft",
         "slug": "",
@@ -242,43 +68,9 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2025/07/08/bulgaria-issues-weather-warnings-for-july-9-over-forecast-high-temperatures-strong-winds/"
+        "sourceUrl": "https://sofiaglobe.com/2026/11/24/klm-to-operate-sofia-amsterdam-direct-flights-from-march-2027/"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria issues weather warnings for July 9 over forecast high temperatures, strong winds\nPodklad: Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for several districts for July 9 because\nOdkaz: https://sofiaglobe.com/2025/07/08/bulgaria-issues-weather-warnings-for-july-9-over-forecast-high-temperatures-strong-winds/"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria issues weather warnings over scorching temperatures forecast for July 8",
-      "excerpt": "For a third consecutive day, Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for most",
-      "originalTitle": "Bulgaria issues weather warnings over scorching temperatures forecast for July 8",
-      "originalExcerpt": "For a third consecutive day, Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for most",
-      "link": "https://sofiaglobe.com/2025/07/07/bulgaria-issues-weather-warnings-over-scorching-temperatures-forecast-for-july-8/",
-      "published": "2025-07-07T10:10:11+00:00",
-      "guid": "https://sofiaglobe.com/?p=124143",
-      "relevanceScore": 10,
-      "relevanceKeywords": [
-        "weather",
-        "warning"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "počasí / bezpečnost",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2025/07/07/bulgaria-issues-weather-warnings-over-scorching-temperatures-forecast-for-july-8/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria issues weather warnings over scorching temperatures forecast for July 8\nPodklad: For a third consecutive day, Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for most\nOdkaz: https://sofiaglobe.com/2025/07/07/bulgaria-issues-weather-warnings-over-scorching-temperatures-forecast-for-july-8/"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: KLM to operate Sofia – Amsterdam direct flights from March 28 2027\nPodklad: For the first time, Dutch national carrier KLM will operate direct flights between Sofia and Amsterdam, with services scheduled to\nOdkaz: https://sofiaglobe.com/2026/11/24/klm-to-operate-sofia-amsterdam-direct-flights-from-march-2027/"
     }
   ],
   "errors": []
