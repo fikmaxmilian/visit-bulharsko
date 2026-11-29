@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026112901,
+      "type": "post",
+      "slug": "bulharsko-snih-doprava-letiste-29-listopadu-2026",
+      "path": "/bulharsko-snih-doprava-letiste-29-listopadu-2026/",
+      "title": "Silné sněžení komplikuje dopravu v Bulharsku",
+      "excerpt": "Silné sněžení v Bulharsku způsobilo 29. listopadu uzavírky silnic a zpoždění vlaků i letů. Silničáři doporučili cestovat jen v nezbytných případech.",
+      "date": "2026-11-29T00:00:00",
+      "modified": "2026-11-29T18:59:29+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Sníh komplikuje dopravu v Bulharsku",
+        "description": "Silné sněžení 29. listopadu narušilo dopravu v Bulharsku. Silničáři doporučili omezit cesty, zpoždění hlásí také letiště v Sofii."
+      },
+      "content": "<p>Silné sněžení v neděli 29. listopadu výrazně zkomplikovalo dopravu v Bulharsku. Tamní Agentura silniční infrastruktury vyzvala veřejnost, aby cestovala pouze v nezbytných případech. Problémy se podle zveřejněných informací týkají silnic, železnice i letecké dopravy a v některých místech nastaly také výpadky elektřiny.</p>\n<h2>Silničáři doporučili cesty odložit</h2>\n<p>Výzva silniční agentury reaguje na husté sněžení a rychle se zhoršující podmínky. Řidiči by měli před odjezdem ověřit stav celé trasy a počítat s uzavírkami nebo zdržením. Zvláštní upozornění míří na nákladní vozidla: na cestu mají vyjet pouze s pneumatikami vhodnými do zimních podmínek a s předepsanou hloubkou dezénu.</p>\n<p>Doporučení cestovat jen tehdy, když je to nutné, je důležité i pro návštěvníky jedoucí pronajatým autem. Zimní situace se netýká jen horských středisek; sníh a vítr mohou ovlivnit hlavní silniční tahy i příjezdy do měst. Před cestou je vhodné zkontrolovat aktuální dopravní informace, předpověď a vybavení vozu. Časový plán by měl mít dostatečnou rezervu.</p>\n<h2>Letiště v Sofii upozorňuje na zpoždění</h2>\n<p>Letiště Vasila Levského v Sofii uvedlo, že hustý sníh, silný vítr vytvářející závěje a nízké teploty komplikují odklízení letištních ploch i odmrazování letadel. Cestující proto mají počítat s možným zpožděním. Situace se může měnit podle dalšího vývoje počasí a provozních podmínek jednotlivých spojů.</p>\n<p>Pokud máte 29. listopadu nebo v následujících hodinách naplánovaný let ze Sofie či přílet do bulharské metropole, ověřte jeho stav přímo u aerolinky a na webu letiště ještě před odjezdem. Kvůli zimnímu provozu je rozumné dorazit s větší rezervou, současně ale nevyjíždět zbytečně brzy bez kontroly aktuálního času odletu.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Češi, kteří jsou nyní v Bulharsku, by měli zvážit odklad delších přesunů autem a nespoléhat na běžné jízdní doby. U cesty na letiště je potřeba sledovat současně stav silnic i konkrétní let. Zpráva neznamená plošné zastavení dopravy v celé zemi, ale potvrzuje závažné komplikace a možnost rychlých změn. Pokyny místních úřadů a dopravců mají přednost před původním itinerářem.</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/11/29/travel-only-if-absolutely-necessary-road-agency-says-as-heavy-snow-hits-bulgaria/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026112701,
       "type": "post",
       "slug": "vanocni-trhy-sofie-plovdiv-2026",
