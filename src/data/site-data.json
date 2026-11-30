@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026113001,
+      "type": "post",
+      "slug": "letiste-sofie-uzavreno-prilety-snih-listopad-2026",
+      "path": "/letiste-sofie-uzavreno-prilety-snih-listopad-2026/",
+      "title": "Letiště v Sofii kvůli sněhu dočasně uzavřelo přílety",
+      "excerpt": "Letiště v Sofii 29. listopadu večer dočasně nepřijímalo přilétající letadla. Silné sněžení způsobilo mnohahodinová zpoždění a rušení spojů.",
+      "date": "2026-11-30T00:00:00",
+      "modified": "2026-11-30T08:51:28+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Letiště Sofie kvůli sněhu uzavřelo přílety",
+        "description": "Letiště v Sofii 29. listopadu večer dočasně uzavřelo přílety. Sníh způsobil mnohahodinová zpoždění a rušení letů."
+      },
+      "content": "<p>Letiště Vasila Levského v Sofii přestalo v neděli 29. listopadu večer dočasně přijímat přilétající letadla. Omezení začalo ve 21:00 místního času a podle tehdejšího oznámení mělo skončit v dosud neurčenou dobu v pondělí ráno. Důvodem byly potíže pozemního odbavení během silného sněžení.</p>\n<h2>Zpoždění se protáhla na několik hodin</h2>\n<p>Situace se během neděle postupně zhoršovala. Letiště ráno uvádělo odchylky letového řádu zhruba 15 až 30 minut a žádné zrušené spoje. Později však některé odlety nabraly zpoždění pět až osm hodin a pět letů ze Sofie bylo zrušeno. Mezi dotčenými spoji byly podle zdroje lety Bulgaria Air do Paříže a některé lety Lufthansy.</p>\n<p>Provoz komplikoval hustý sníh, silný vítr a tvorba závějí. Provozovatel letiště Sof Connect uvedl, že ranveje průběžně odklízel, problémy se ale objevily u odmrazování letadel. Ne všechny odmrazovací stroje pozemních operátorů byly provozuschopné a při přibližně 40 centimetrech sněhu trvala příprava letadel déle než obvykle.</p>\n<h2>Úřad zahájí kontrolu odbavení</h2>\n<p>Bulharský ministr dopravy nařídil civilnímu leteckému úřadu prověřit provozovatele letiště i tři společnosti zajišťující pozemní obsluhu. Kontrola se má zaměřit na připravenost techniky a zvládnutí provozu při zimním počasí. Provozovatel zároveň uvedl, že před pondělním provozem byla přijata opatření k omezení dalších problémů, velmi nízké ranní teploty ale mohou odbavení dál zpomalovat.</p>\n<h2>Co mají udělat cestující</h2>\n<p>Cestující s odletem nebo příletem v Sofii by neměli vycházet jen z původního itineráře. Aktuální stav je nutné ověřit přímo u aerolinky a na odletové či příletové tabuli letiště. Při zrušení nebo výrazném zpoždění je vhodné sledovat pokyny dopravce k náhradnímu spoji a uschovat účtenky za nezbytné výdaje.</p>\n<p>Nová zpráva navazuje na širší dopravní komplikace, které sněžení způsobilo po celém Bulharsku. Pro české cestovatele je podstatné, že omezení na letišti představuje konkrétní další vývoj: večer byly zastaveny přílety a odbavení se výrazně zpomalilo. Při cestě na letiště je proto rozumné počítat s časovou rezervou, ale dorazit podle instrukcí aerolinky, pokud dopravce let výslovně nezrušil.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://sofiaglobe.com/2026/11/29/bulgarias-sofia-airport-closes-for-all-landing-flights-overnight-unable-to-cope-with-snowy-winter-conditions/\" target=\"_blank\" rel=\"noopener noreferrer\">The Sofia Globe</a></p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/11/29/bulgarias-sofia-airport-closes-for-all-landing-flights-overnight-unable-to-cope-with-snowy-winter-conditions/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026112901,
       "type": "post",
       "slug": "bulharsko-snih-doprava-letiste-29-listopadu-2026",

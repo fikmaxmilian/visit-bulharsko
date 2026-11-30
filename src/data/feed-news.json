@@ -1,8 +1,43 @@
 {
-  "generatedAt": "2026-11-29T17:58:35.981505+00:00",
+  "generatedAt": "2026-11-30T07:50:43.857268+00:00",
   "mode": "fast-news-drafts",
   "policy": "External RSS is used only as source material. Publish short Czech own-words fast news with clear travel impact. No FAQ or mandatory image for fast updates.",
   "items": [
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Bulgaria’s Sofia Airport closes for all landing flights overnight, unable to cope with snowy winter conditions",
+      "excerpt": "Bulgaria’s Vassil Levski Sofia Airport closed for all landing flights from 9am on November 29 until an unspecified time on",
+      "originalTitle": "Bulgaria’s Sofia Airport closes for all landing flights overnight, unable to cope with snowy winter conditions",
+      "originalExcerpt": "Bulgaria’s Vassil Levski Sofia Airport closed for all landing flights from 9am on November 29 until an unspecified time on",
+      "link": "https://sofiaglobe.com/2026/11/29/bulgarias-sofia-airport-closes-for-all-landing-flights-overnight-unable-to-cope-with-snowy-winter-conditions/",
+      "published": "2026-11-29T21:41:29+00:00",
+      "guid": "https://sofiaglobe.com/?p=130040",
+      "relevanceScore": 15,
+      "relevanceKeywords": [
+        "sofia",
+        "airport",
+        "flights"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "doprava / lety",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/11/29/bulgarias-sofia-airport-closes-for-all-landing-flights-overnight-unable-to-cope-with-snowy-winter-conditions/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Sofia Airport closes for all landing flights overnight, unable to cope with snowy winter conditions\nPodklad: Bulgaria’s Vassil Levski Sofia Airport closed for all landing flights from 9am on November 29 until an unspecified time on\nOdkaz: https://sofiaglobe.com/2026/11/29/bulgarias-sofia-airport-closes-for-all-landing-flights-overnight-unable-to-cope-with-snowy-winter-conditions/"
+    },
     {
       "source": "The Sofia Globe",
       "sourceUrl": "https://sofiaglobe.com/feed/",
@@ -70,6 +105,76 @@
         "sourceUrl": "https://sofiaglobe.com/2026/11/29/weather-warnings-issued-for-bulgaria-over-icy-temperatures-forecast-for-november-30/"
       },
       "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Weather warnings issued for Bulgaria over icy temperatures forecast for November 30\nPodklad: Bulgaria’s national meteorological bureau has issued a Code Orange warning of dangerous weather for the Bourgas district for November 30\nOdkaz: https://sofiaglobe.com/2026/11/29/weather-warnings-issued-for-bulgaria-over-icy-temperatures-forecast-for-november-30/"
+    },
+    {
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Sanctioned Russian Shadow Fleet Tanker Runs Aground Near Sozopol",
+      "excerpt": "The tanker Kairos, which is under European Union and British sanctions as part of Russia’s so-called shadow fleet, ran aground near Sozopol after drifting in rough seas when its anchor failed, the Ministry of Transport s",
+      "originalTitle": "Sanctioned Russian Shadow Fleet Tanker Runs Aground Near Sozopol",
+      "originalExcerpt": "The tanker Kairos, which is under European Union and British sanctions as part of Russia’s so-called shadow fleet, ran aground near Sozopol after drifting in rough seas when its anchor failed, the Ministry of Transport said. The vessel had been anchored in the Bay of Burgas until Saturday afternoon, when its anchor could no longer hold it in place and it began drifting in adverse weather conditions marked by strong winds and rough seas, the ministry reported. At around 8 p....",
+      "link": "https://www.novinite.com/view_news.php?id=241833",
+      "published": "2026-11-29T11:29:18+02:00",
+      "guid": "241833",
+      "relevanceScore": 14,
+      "relevanceKeywords": [
+        "burgas",
+        "sozopol",
+        "weather"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "počasí / bezpečnost",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=241833"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Sanctioned Russian Shadow Fleet Tanker Runs Aground Near Sozopol\nPodklad: The tanker Kairos, which is under European Union and British sanctions as part of Russia’s so-called shadow fleet, ran aground near Sozopol after drifting in rough seas when its anchor failed, the Ministry of Transport said. The vessel had been anchored in the Bay of Burgas until Saturday afternoon, when its anchor could no longer hold it in place and it began drifting in adverse weather conditions marked by strong winds and rough seas, the ministry reported. At around 8 p....\nOdkaz: https://www.novinite.com/view_news.php?id=241833"
+    },
+    {
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Winter Storm Triggers Road Closures, Power Cuts and Transport Chaos in Bulgaria",
+      "excerpt": "Heavy snowfall, strong winds and blizzards have disrupted transport across Bulgaria, leaving dozens of settlements without electricity, stranding vehicles and passengers, and forcing road closures and restrictions, accor",
+      "originalTitle": "Winter Storm Triggers Road Closures, Power Cuts and Transport Chaos in Bulgaria",
+      "originalExcerpt": "Heavy snowfall, strong winds and blizzards have disrupted transport across Bulgaria, leaving dozens of settlements without electricity, stranding vehicles and passengers, and forcing road closures and restrictions, according to reports from BGNES, BNT, state agencies and local authorities. On November 29, 2026, much of the country woke to severe winter conditions after prolonged heavy snowfall, accompanied by strong winds and a sharp fall in temperatures. Snow had spread across 20 districts by nightfall....",
+      "link": "https://www.novinite.com/view_news.php?id=241832",
+      "published": "2026-11-29T11:24:01+02:00",
+      "guid": "241832",
+      "relevanceScore": 10,
+      "relevanceKeywords": [
+        "road",
+        "storm",
+        "snow"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "počasí / bezpečnost",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=241832"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Winter Storm Triggers Road Closures, Power Cuts and Transport Chaos in Bulgaria\nPodklad: Heavy snowfall, strong winds and blizzards have disrupted transport across Bulgaria, leaving dozens of settlements without electricity, stranding vehicles and passengers, and forcing road closures and restrictions, according to reports from BGNES, BNT, state agencies and local authorities. On November 29, 2026, much of the country woke to severe winter conditions after prolonged heavy snowfall, accompanied by strong winds and a sharp fall in temperatures. Snow had spread across 20 districts by nightfall....\nOdkaz: https://www.novinite.com/view_news.php?id=241832"
     },
     {
       "source": "The Sofia Globe",
@@ -211,44 +316,6 @@
       "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Protest Outside the French Embassy: Bulgarian Fans Seek Accountability for the Attacks in Marseille\nPodklad: Levski Sofia supporters and other citizens gathered outside the French Embassy in Sofia on Friday to demand justice over the violence surrounding the club's match against Olympique de Marseille in France, BTA reported. Eleven Bulgarian nationals were injured in incidents before Thursday night's game. Oborishte Street was closed to traffic during the demonstration, while police presence in the area was reinforced....\nOdkaz: https://www.novinite.com/view_news.php?id=241829"
     },
     {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Heavy Snowfall and Dangerous Driving Conditions Forecast for Bulgaria This Weekend",
-      "excerpt": "A red weather warning has been issued for six Bulgarian regions ahead of heavy rain, snowfall, strong winds and blizzards expected over the weekend, according to the forecast. The highest-level alert applies to Vidin, Mo",
-      "originalTitle": "Heavy Snowfall and Dangerous Driving Conditions Forecast for Bulgaria This Weekend",
-      "originalExcerpt": "A red weather warning has been issued for six Bulgarian regions ahead of heavy rain, snowfall, strong winds and blizzards expected over the weekend, according to the forecast. The highest-level alert applies to Vidin, Montana, Vratsa, Lovech, Gabrovo and Sofia Province, where heavy rainfall is expected to turn rapidly into snow, accompanied by strong wind gusts. An orange warning has been issued for the rest of the country. ...",
-      "link": "https://www.novinite.com/view_news.php?id=241824",
-      "published": "2026-11-27T17:03:00+02:00",
-      "guid": "241824",
-      "relevanceScore": 23,
-      "relevanceKeywords": [
-        "sofia",
-        "weather",
-        "snow",
-        "rain",
-        "warning",
-        "alert"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "počasí / bezpečnost",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241824"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Heavy Snowfall and Dangerous Driving Conditions Forecast for Bulgaria This Weekend\nPodklad: A red weather warning has been issued for six Bulgarian regions ahead of heavy rain, snowfall, strong winds and blizzards expected over the weekend, according to the forecast. The highest-level alert applies to Vidin, Montana, Vratsa, Lovech, Gabrovo and Sofia Province, where heavy rainfall is expected to turn rapidly into snow, accompanied by strong wind gusts. An orange warning has been issued for the rest of the country. ...\nOdkaz: https://www.novinite.com/view_news.php?id=241824"
-    },
-    {
       "source": "The Sofia Globe",
       "sourceUrl": "https://sofiaglobe.com/feed/",
       "category": "zpravy-bulharsko",
@@ -282,74 +349,6 @@
         "sourceUrl": "https://sofiaglobe.com/2026/11/27/bulgaria-issues-highest-level-dangerous-weather-warning-for-snow-wind-on-november-28/"
       },
       "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria issues highest-level dangerous weather warning for snow, wind on November 28\nPodklad: Bulgaria’s national meteorological bureau has issued the highest-level warning of very dangerous weather – Code Red – for a number\nOdkaz: https://sofiaglobe.com/2026/11/27/bulgaria-issues-highest-level-dangerous-weather-warning-for-snow-wind-on-november-28/"
-    },
-    {
-      "source": "Novinite / Sofia News Agency",
-      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria's EnduroSat Books Two Dedicated Launches on Blue Origin's New Glenn Rocket",
-      "excerpt": "Bulgarian satellite manufacturer EnduroSat has signed an agreement with Jeff Bezos-founded space company Blue Origin for two dedicated launches aboard its New Glenn rocket, with the first mission planned for 2029. Both f",
-      "originalTitle": "Bulgaria's EnduroSat Books Two Dedicated Launches on Blue Origin's New Glenn Rocket",
-      "originalExcerpt": "Bulgarian satellite manufacturer EnduroSat has signed an agreement with Jeff Bezos-founded space company Blue Origin for two dedicated launches aboard its New Glenn rocket, with the first mission planned for 2029. Both flights will carry satellites belonging exclusively to EnduroSat's clients and will depart from Cape Canaveral, Florida. Under the agreement, EnduroSat will supply the satellites and oversee their integration and preparation for flight. ...",
-      "link": "https://www.novinite.com/view_news.php?id=241815",
-      "published": "2026-11-27T11:01:00+02:00",
-      "guid": "241815",
-      "relevanceScore": 12,
-      "relevanceKeywords": [
-        "flight",
-        "flights"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "doprava / lety",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241815"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgaria's EnduroSat Books Two Dedicated Launches on Blue Origin's New Glenn Rocket\nPodklad: Bulgarian satellite manufacturer EnduroSat has signed an agreement with Jeff Bezos-founded space company Blue Origin for two dedicated launches aboard its New Glenn rocket, with the first mission planned for 2029. Both flights will carry satellites belonging exclusively to EnduroSat's clients and will depart from Cape Canaveral, Florida. Under the agreement, EnduroSat will supply the satellites and oversee their integration and preparation for flight. ...\nOdkaz: https://www.novinite.com/view_news.php?id=241815"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "KLM to operate Sofia – Amsterdam direct flights from March 28 2027",
-      "excerpt": "For the first time, Dutch national carrier KLM will operate direct flights between Sofia and Amsterdam, with services scheduled to",
-      "originalTitle": "KLM to operate Sofia – Amsterdam direct flights from March 28 2027",
-      "originalExcerpt": "For the first time, Dutch national carrier KLM will operate direct flights between Sofia and Amsterdam, with services scheduled to",
-      "link": "https://sofiaglobe.com/2026/11/24/klm-to-operate-sofia-amsterdam-direct-flights-from-march-2027/",
-      "published": "2026-11-24T13:16:33+00:00",
-      "guid": "https://sofiaglobe.com/?p=129962",
-      "relevanceScore": 9,
-      "relevanceKeywords": [
-        "sofia",
-        "flights"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "doprava / lety",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/11/24/klm-to-operate-sofia-amsterdam-direct-flights-from-march-2027/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: KLM to operate Sofia – Amsterdam direct flights from March 28 2027\nPodklad: For the first time, Dutch national carrier KLM will operate direct flights between Sofia and Amsterdam, with services scheduled to\nOdkaz: https://sofiaglobe.com/2026/11/24/klm-to-operate-sofia-amsterdam-direct-flights-from-march-2027/"
     }
   ],
   "errors": []
