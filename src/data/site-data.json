@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026113002,
+      "type": "post",
+      "slug": "letiste-sofie-obnovilo-prilety-po-snehu-2026",
+      "path": "/letiste-sofie-obnovilo-prilety-po-snehu-2026/",
+      "title": "Letiště v Sofii po noční uzávěře obnovilo přílety",
+      "excerpt": "Letiště v Sofii 30. listopadu ráno znovu otevřelo přílety po přibližně dvanáctihodinové uzávěře. Následky sněhové kalamity mohou dál ovlivňovat letové řády.",
+      "date": "2026-11-30T00:00:00",
+      "modified": "2026-11-30T13:01:54+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Letiště v Sofii obnovilo přílety po sněhu",
+        "description": "Letiště v Sofii 30. listopadu ráno obnovilo přílety. Po noční uzávěře a desítkách zrušených spojů mohou přetrvávat změny letových řádů."
+      },
+      "content": "<p>Letiště Vasila Levského v Sofii v pondělí 30. listopadu ráno znovu otevřelo provoz pro přilétající letadla. Přílety byly předchozí večer zastaveny kvůli sněhu a námraze přibližně na dvanáct hodin. První letadlo po obnovení provozu přistálo v 8:56 místního času.</p>\n<h2>Desítky letů byly zrušeny nebo zpožděny</h2>\n<p>Nedělní zimní počasí zasáhlo provoz výrazněji, než naznačovaly první ranní odhady. Podle údajů letiště bylo 29. listopadu z celkových 186 plánovaných letů 77 zrušeno a dalších 56 mělo zpoždění. Cestující si zároveň stěžovali na nedostatek informací o dalším vývoji a změnách svých spojů.</p>\n<p>Tři civilní lety původně mířící do Sofie byly během noci odkloněny na letiště v Burgasu. Šlo o spoje Ryanairu z Birminghamu a Madridu a let společnosti GullivAir z Phuketu. Burgaské letiště uvedlo, že zůstává otevřené, je připravené na zimní provoz a může přijímat i další odkloněné spoje.</p>\n<h2>Co to znamená pro cestovatele</h2>\n<p>Obnovení příletů je dobrou zprávou, neznamená však okamžitý návrat celého letového řádu do normálu. Po tak velkém počtu zrušených a zpožděných spojů se mohou změny promítat i do následujících rotací letadel. Cestující do Sofie nebo ze Sofie by proto měli před cestou na letiště zkontrolovat stav konkrétního letu přímo u dopravce a v online přehledu letiště.</p>\n<p>Pokud byl let zrušen nebo odkloněn, je vhodné řídit se pokyny letecké společnosti a uchovat potvrzení i účtenky za nezbytné výdaje. Při přestupu je rozumné počítat s větší časovou rezervou. Zimní počasí může komplikovat také pozemní dopravu v okolí bulharského hlavního města.</p>\n<p>Aktuální stav je potřeba ověřit i v případě, že odletové letiště zatím nehlásí problém. Letadlo určené pro spoj do Bulharska může přiletět pozdě z předchozí rotace. Samotné znovuotevření příletové dráhy proto není potvrzením, že každý plánovaný spoj odletí podle původního času.</p>\n<h2>Provoz letiště čeká kontrola</h2>\n<p>Bulharský ministr dopravy nařídil prověřit provozovatele letiště i tři firmy zajišťující pozemní odbavení. Podle jeho vyjádření probíhaly práce na ranvejích, dostupná kapacita ale nestačila k plynulému provozu. Kontrola se má zabývat tím, jak letiště a jeho partneři zvládli mimořádné zimní podmínky.</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/11/30/bulgarias-sofia-airport-reopens-for-arriving-flights/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026113001,
       "type": "post",
       "slug": "letiste-sofie-uzavreno-prilety-snih-listopad-2026",
