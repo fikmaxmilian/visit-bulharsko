@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026120101,
+      "type": "post",
+      "slug": "bulharsko-mraz-vystraha-1-prosince-2026",
+      "path": "/bulharsko-mraz-vystraha-1-prosince-2026/",
+      "title": "Téměř celé Bulharsko má výstrahu před silným mrazem",
+      "excerpt": "Pro 1. prosince platí téměř v celém Bulharsku žlutá výstraha před nízkými teplotami. Přes den má na většině území zůstat pod nulou, v horách hrozí sněhové jazyky.",
+      "date": "2026-12-01T00:00:00",
+      "modified": "2026-12-01T09:00:50+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Bulharsko varuje před silným mrazem 1. prosince",
+        "description": "Téměř v celém Bulharsku platí 1. prosince žlutá výstraha před mrazem. Přes den zůstane pod nulou, v horách hrozí závěje."
+      },
+      "content": "<p>Téměř pro celé Bulharsko platí v úterý 1. prosince žlutá meteorologická výstraha před nebezpečně nízkými teplotami. Bulharský Národní institut meteorologie a hydrologie očekává, že na většině území zůstane pod nulou po převážnou část dne. Varování se týká všech 28 oblastí, s výjimkou několika obcí na krajním jihozápadě a jihovýchodě země.</p>\n<h2>Teploty mohou v noci klesnout k −13 °C</h2>\n<p>Noční minima se mají pohybovat přibližně mezi −13 a −8 °C. V Sofii meteorologové očekávají kolem −13 °C, denní maximum má dosáhnout jen asi −6 °C. Na většině území se odpolední teploty udrží mezi −6 a −1 °C. Mírnější bude pobřeží Černého moře, kde se čekají nejvyšší hodnoty od 1 do 4 °C.</p>\n<p>Přes den má na většině území převládat slunečno. V nížinách a údolích se ale ráno může držet mlha nebo nízká oblačnost. V oblasti pohoří Strandža se očekává zatažená obloha a sněhové přeháňky. Ve východním Bulharsku bude navíc foukat mírný až silný severní až severozápadní vítr, který pocitovou teplotu ještě sníží. Podmínky budou vhodné pro tvorbu náledí.</p>\n<h2>V horských průsmycích hrozí závěje</h2>\n<p>Na horách má být většinou jasno, avšak se silným až bouřlivým severovýchodním větrem. Meteorologové upozorňují na možnost sněhových jazyků a závějí v horských průsmycích. Teplota ve výšce 1 200 metrů se má pohybovat kolem −5 °C a ve 2 000 metrech přibližně kolem −9 °C. Na jižní části černomořského pobřeží se může místy objevit slabé sněžení.</p>\n<h2>Co to znamená pro cestovatele</h2>\n<p>Čeští návštěvníci by měli počítat s náledím nejen v horských střediscích, ale také ve městech a na příjezdových komunikacích. Před jízdou autem je vhodné ověřit aktuální stav trasy, mít zimní výbavu a ponechat si časovou rezervu. V Sofii a dalších městech mohou být rizikové především chodníky, schody a méně udržované vedlejší ulice.</p>\n<p>Při cestě do hor je důležité sledovat místní předpověď a informace o průjezdnosti průsmyků. Silný vítr může rychle navát sníh zpět na odklizenou vozovku. Cestující letecky by po nedávném sněhovém narušení provozu měli průběžně kontrolovat stav svého konkrétního spoje u aerolinky a letiště.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://www.novinite.com/view_news.php?id=241858\" target=\"_blank\" rel=\"noopener noreferrer\">Novinite / Sofia News Agency</a></p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241858",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026113002,
       "type": "post",
       "slug": "letiste-sofie-obnovilo-prilety-po-snehu-2026",
