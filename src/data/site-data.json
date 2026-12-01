@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026120103,
+      "type": "post",
+      "slug": "ministr-kritizuje-provoz-letiste-sofie-po-snehu-2026",
+      "path": "/ministr-kritizuje-provoz-letiste-sofie-po-snehu-2026/",
+      "title": "Ministr kritizuje provoz letiště v Sofii, po sněhovém chaosu hrozí sankce",
+      "excerpt": "Bulharský ministr dopravy po víkendovém kolapsu letiště v Sofii požaduje nápravu a maximální sankce. Letiště 1. prosince hlásilo návrat k běžnému provozu.",
+      "date": "2026-12-01T00:00:00",
+      "modified": "2026-12-01T17:01:28+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Po chaosu na letišti v Sofii hrozí sankce",
+        "description": "Bulharský ministr dopravy po sněhovém kolapsu letiště v Sofii žádá nápravu a hrozí sankcemi. Provoz se 1. prosince vrátil k normálu."
+      },
+      "content": "<p>Bulharský ministr dopravy Georgi Peev ostře kritizoval provozovatele letiště Vasila Levského v Sofii po víkendových problémech způsobených silným sněžením. Na mimořádném jednání 1. prosince požadoval okamžitá opatření a oznámil, že odpovědným společnostem mají být uloženy nejvyšší možné sankce. Pokud se fungování letiště nezlepší, stát podle něj může zahájit postup směřující k ukončení koncesní smlouvy.</p>\n<h2>Stížnosti mířily na informace i odbavení</h2>\n<p>Během víkendu se cestující potýkali s rušením a zpožděním letů, dlouhým čekáním na zavazadla a nedostatkem informací. Ministr spojil problémy s nedostatkem personálu, technickými poruchami a nepřipraveností na očekávané zimní počasí. Kritizoval koncesionáře SOF Connect i firmy zajišťující pozemní odbavení a odmrazování letadel.</p>\n<p>Vedení letiště odpovědnost přijalo a uvedlo, že bude se státními institucemi a provozními partnery pracovat na tom, aby se situace neopakovala. Podle generálního ředitele SOF Connect Jesúse Caballera byla největší potíž v odmrazování letadel před odletem. Část techniky v náročných podmínkách selhala a spotřeba odmrazovací kapaliny byla výrazně vyšší než obvykle.</p>\n<h2>Letiště hlásí návrat k normálnímu provozu</h2>\n<p>SOF Connect 1. prosince oznámil, že letiště znovu funguje běžně a lety jsou odbavovány podle plánu. Aktuální zpráva tak nepřináší nové omezení pro cestující, ale potvrzuje, že bulharské úřady budou vyhodnocovat odpovědnost za víkendový kolaps a požadují změny v zimní připravenosti.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Cestující mířící do Sofie by měli i po obnovení provozu kontrolovat stav konkrétního letu přímo u aerolinky. Následky rozsáhlého zpoždění se mohou projevit na dalších rotacích letadel nebo při odbavení zavazadel, i když letiště jako celek hlásí standardní režim. Praktické je přijet s časovou rezervou, sledovat odletovou tabuli a uchovat si doklady o případných výdajích vzniklých kvůli zpoždění.</p>\n<p>Pro další zimní cesty je důležité, zda letiště a pozemní operátoři skutečně posílí personál, techniku a zásoby pro odmrazování. Samotná hrozba sankcí nyní nemění pravidla pro cestující ani letový řád. Ukazuje však, že stát považuje víkendové selhání za závažné a bude po provozovatelích požadovat konkrétní nápravu.</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/12/01/bulgarias-transport-minister-peeved-at-sofia-airports-concession-holder/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026120102,
       "type": "post",
       "slug": "tanker-kairos-uvizl-u-sozopolu-2026",
