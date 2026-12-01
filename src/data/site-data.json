@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026120102,
+      "type": "post",
+      "slug": "tanker-kairos-uvizl-u-sozopolu-2026",
+      "path": "/tanker-kairos-uvizl-u-sozopolu-2026/",
+      "title": "U Sozopolu uvázl tanker Kairos, úřady zatím nehlásí únik paliva",
+      "excerpt": "Tanker Kairos po zimní bouři uvázl na skalách jen několik metrů od pobřeží u Sozopolu. Bulharské úřady připravují kontrolu plavidla a zatím nehlásí únik ropných látek.",
+      "date": "2026-12-01T00:00:00",
+      "modified": "2026-12-01T13:01:42+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "U Sozopolu uvázl tanker Kairos na skalách",
+        "description": "Tanker Kairos uvázl na skalách u Sozopolu. Úřady chystají kontrolu trupu a okolního moře, únik paliva zatím nezjistily."
+      },
+      "content": "<p>Ropný tanker Kairos po bouřlivém zimním počasí uvázl na skalách u Sozopolu na jižním pobřeží Bulharska. Loď se podle dostupných informací o víkendu uvolnila z kotviště a nyní leží pevně zaklíněná jen několik metrů od břehu poblíž rezidenčního areálu Sozopolis. Bulharské úřady připravují podrobnou kontrolu plavidla a jeho okolí.</p>\n<h2>Úřady zatím nezjistily znečištění moře</h2>\n<p>Na jednání v Burgasu se sešli zástupci námořní správy, námořnictva a regionální inspekce životního prostředí. Podle jejich dosavadního vyhodnocení nejsou patrné úniky paliva ani oleje a tanker má být podle lodních dokumentů prázdný. Úřady proto v této chvíli nehlásí bezprostřední ohrožení moře, stav však chtějí dál sledovat.</p>\n<p>Kontrola má začít, jakmile se uklidní moře. Odborníci chtějí zmapovat skály a hloubku vody kolem lodi, prověřit, na jak velké části trupu tanker spočívá, a pomocí potápěčů nebo podvodního dronu hledat případné trhliny. Technický tým má poté určit, jaké remorkéry a další vybavení budou potřeba k bezpečnému stažení plavidla zpět na vodu. Součástí postupu má být také zpráva o stavu životního prostředí v okolí.</p>\n<h2>Situaci komplikuje právní stav lodi</h2>\n<p>Kairos je podle vedoucího námořní správy v Burgasu momentálně bez platné vlajky a pojištění. Jeho dočasná registrace pod gambijskou vlajkou vypršela a nebyla obnovena. Plavidlo je navíc sankcionované a úřady je spojují s takzvanou stínovou flotilou. To může zkomplikovat komunikaci o odpovědnosti i hrazení nákladů na vyproštění. Starosta Sozopolu proto požaduje rychlý koordinovaný postup a úplné zdokumentování případných škod.</p>\n<h2>Co to znamená pro cestovatele</h2>\n<p>Pro návštěvníky Sozopolu zatím nebylo oznámeno obecné omezení pobytu ani zákaz vstupu na pláže. Událost je ale důležitá pro každého, kdo se pohybuje u pobřeží poblíž Sozopolis: k místu zásahu se nepřibližujte po souši ani na člunu a respektujte pokyny policie, pobřežních orgánů a obce. Vyprošťování může přinést dočasná lokální omezení pro lodě, rybáře nebo přístup k části pobřeží.</p>\n<p>Cestovatelé by měli sledovat oznámení města Sozopol a místních úřadů, zvlášť po zahájení inspekce a následného přesunu tankeru. Pokud by se objevily známky znečištění, například zápach paliva nebo mastná vrstva na hladině, je vhodné opustit bezprostřední okolí a upozornit místní tísňovou linku 112. Podle zprávy zveřejněné 30. listopadu však úřady žádný únik ropných látek nezaznamenaly.</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/11/30/bulgarias-authorities-discuss-steps-to-deal-with-tanker-stranded-on-the-rocks-near-sozopol/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026120101,
       "type": "post",
       "slug": "bulharsko-mraz-vystraha-1-prosince-2026",
