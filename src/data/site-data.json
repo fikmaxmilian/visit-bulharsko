@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026120501,
+      "type": "post",
+      "slug": "bansko-otevrelo-lyzarsky-areal-prosinec-2026",
+      "path": "/bansko-otevrelo-lyzarsky-areal-prosinec-2026/",
+      "title": "Bansko otevřelo část lyžařského areálu, oficiální start sezony bude 19. prosince",
+      "excerpt": "Bulharské Bansko zahájilo omezený lyžařský provoz už 3. prosince. Otevřené jsou čtyři tratě včetně sjezdu Ski Road do města, oficiální start sezony je naplánován na 19. prosince.",
+      "date": "2026-12-05T00:00:00",
+      "modified": "2026-12-05T13:01:20+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Bansko otevřelo část lyžařského areálu",
+        "description": "Bansko zahájilo omezený lyžařský provoz 3. prosince. Otevřelo čtyři tratě, oficiální start sezony je naplánován na 19. prosince."
+      },
+      "content": "<p>Bulharské horské středisko Bansko otevřelo ve čtvrtek 3. prosince první část lyžařského areálu. Provoz tak začal více než dva týdny před oficiálním zahájením zimní sezony, které resort plánuje na 19. prosince. Pro návštěvníky mířící do pohoří Pirin je to příležitost k časnému lyžování, zatím však nejde o otevření celého areálu.</p>\n<h2>V provozu jsou čtyři tratě</h2>\n<p>Podle oznámení střediska se lyžuje na tratích Kolarski, Stara Pista a Ulen. Otevřená je také Ski Road, tedy dlouhý sjezd vedoucí z lyžařské oblasti směrem do Banska. Před cestou je přesto vhodné ověřit aktuální mapu provozu lanovek a sjezdovek přímo u areálu: rozsah časného provozu se může měnit podle počasí, úpravy tratí a technických podmínek.</p>\n<p>Sněhová pokrývka dosahovala 2. prosince podle zveřejněných údajů přibližně 35 centimetrů v Bansku, 40 centimetrů na Banderišské poljaně a 50 centimetrů v oblasti Todorky. Otevření pomohlo vydatné sněžení, které o předchozím víkendu zasáhlo různé části Bulharska. Uvedené hodnoty jsou ale momentkou před zahájením provozu, nikoli zárukou stejných podmínek pro další dny.</p>\n<h2>Co to znamená pro české lyžaře</h2>\n<p>Češi, kteří mají pobyt v Bansku rezervovaný na první polovinu prosince, už nemusí automaticky čekat až na slavnostní start sezony. Musejí však počítat s omezenější nabídkou tratí než v hlavní zimě. Praktické je před odjezdem zkontrolovat webkameru, denní provozní informace a předpověď, zvlášť pokud je lyžování hlavním důvodem pobytu. Vyplatí se také ověřit dostupnost konkrétních lanovek a podmínky pro návrat po Ski Road.</p>\n<p>Při cestě autem je vhodné počítat se zimními podmínkami nejen u střediska, ale i na příjezdových silnicích v pohoří Pirin. Časný sníh může prodloužit cestu a situace v údolí nemusí odpovídat podmínkám ve vyšších polohách. Rezervace s možností změny proto dává na začátku sezony větší prostor reagovat na vývoj počasí.</p>\n<p>Oficiální zahájení sezony v Bansku zůstává naplánované na 19. prosince. Další známé bulharské středisko Pamporovo oznámilo start zimní sezony na 11. prosince. Prosincoví návštěvníci tak mají postupně více možností, ale na začátku měsíce je stále rozumné plánovat flexibilně a nespoléhat na plný provoz všech sjezdovek.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">The Sofia Globe</a></p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026120103,
       "type": "post",
       "slug": "ministr-kritizuje-provoz-letiste-sofie-po-snehu-2026",
