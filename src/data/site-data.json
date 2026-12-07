@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026120702,
+      "type": "post",
+      "slug": "sefka-leteckeho-uradu-rezignovala-po-chaosu-letiste-sofie-2026",
+      "path": "/sefka-leteckeho-uradu-rezignovala-po-chaosu-letiste-sofie-2026/",
+      "title": "Šéfka bulharského leteckého úřadu rezignovala po sněhovém chaosu na letišti v Sofii",
+      "excerpt": "Generální ředitelka bulharského Úřadu civilního letectví Anelia Marinovová rezignovala kvůli nedostatkům odhaleným při sněhovém kolapsu letiště v Sofii. Provozovatel chystá nové odmrazovací vybavení.",
+      "date": "2026-12-07T00:00:00",
+      "modified": "2026-12-07T17:02:09+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Šéfka leteckého úřadu rezignovala po chaosu v Sofii",
+        "description": "Šéfka bulharského Úřadu civilního letectví rezignovala po sněhovém kolapsu letiště v Sofii. Provozovatel chystá nové odmrazovací vybavení."
+      },
+      "content": "<p>Generální ředitelka bulharského Úřadu civilního letectví Anelia Marinovová podala rezignaci v souvislosti s vážnými nedostatky v odbavení cestujících na letišti Vasila Levského v Sofii na konci listopadu. Bulharské ministerstvo dopravy oznámilo její odchod 4. prosince a spojilo jej s převzetím odpovědnosti za nedostatečný regulační dohled po sněhovém kolapsu letiště.</p>\n<h2>Zimní provoz odhalil technické i organizační slabiny</h2>\n<p>Silné sněžení 29. listopadu prověřilo připravenost letiště na zimní podmínky. Podle ministerstva selhávalo odmrazovací vybavení, chyběly dostatečné technické kapacity a vázla koordinace mezi zapojenými službami. Výsledkem byly zpožděné a zrušené lety. Stovky cestujících čekaly dlouhé hodiny v terminálech nebo na palubách letadel a nedostávaly včasné informace.</p>\n<p>Rezignace navazuje na dřívější kritiku provozovatele letiště SOF Connect ze strany ministra dopravy Georgiho Peeva. Ministerstvo nyní požaduje podrobnou kontrolu provozní kapacity a technického stavu dráhy, pojezdových cest, stojánek, odbavovacích ploch i terminálů. Koncesionář má předložit konkrétní plán nápravy s termíny, odpovědnými osobami a měřitelnými výsledky.</p>\n<h2>Letiště chce převzít kontrolu nad odmrazováním</h2>\n<p>Člen dozorčí rady SOF Connect Filip Gunev uvedl, že provozovatel plánuje významnou investici do nových systémů a techniky pro odmrazování letadel. Tuto činnost dosud zajišťovaly firmy pozemního odbavení na základě smluv s jednotlivými aerolinkami. Letiště ji chce nově řídit přímo a převzít za ni odpovědnost, aby se podobná situace neopakovala.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Personální změna sama o sobě nemění letový řád ani aktuální odbavení. Je však signálem, že stát po mimořádnosti zpřísňuje dohled a požaduje investice do zimní odolnosti hlavního bulharského letiště. Češi mířící do Sofie během zimy by přesto měli před odjezdem kontrolovat stav svého letu přímo u dopravce a počítat s časovou rezervou při nepříznivém počasí. U navazující dopravy je rozumné neplánovat příliš těsný přestup.</p>\n<p>Provoz letiště se po listopadových komplikacích vrátil k běžnému režimu. Oznámená opatření se týkají prevence budoucích výpadků, nikoli nového omezení pro cestující. Podle úřadů mají změny posílit spolehlivost odbavení při dalších epizodách sněžení a námrazy.</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/12/04/sofia-airport-snow-debacle-head-of-bulgarias-civil-aviation-administration-resigns/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026120701,
       "type": "post",
       "slug": "bulharsko-riziko-vypadku-elektriny-prosinec-2026",
