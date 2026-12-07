@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026120701,
+      "type": "post",
+      "slug": "bulharsko-riziko-vypadku-elektriny-prosinec-2026",
+      "path": "/bulharsko-riziko-vypadku-elektriny-prosinec-2026/",
+      "title": "Bulharská síť čelí rekordní spotřebě, při dalším růstu hrozí krátké výpadky elektřiny",
+      "excerpt": "Spotřeba elektřiny v Bulharsku je kvůli chladu meziročně vyšší o 34 procent. Přenosová síť je stabilní, při dalším růstu odběru ale mohou nastat krátké lokální výpadky.",
+      "date": "2026-12-07T00:00:00",
+      "modified": "2026-12-07T13:01:14+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Bulharsku při rekordní spotřebě hrozí výpadky proudu",
+        "description": "Bulharská elektrická síť je stabilní, při dalším růstu rekordní spotřeby však mohou přijít krátké lokální výpadky. Co mají vědět cestovatelé."
+      },
+      "content": "<p>Chladné počasí zvedlo spotřebu elektřiny v Bulharsku na rekordní úroveň. Ředitel Národního dispečerského centra provozovatele přenosové soustavy ESO Dimitar Zarčev 7. prosince upozornil, že při dalším růstu odběru mohou nastat krátké výpadky. Současně zdůraznil, že země nyní nemá nedostatek elektřiny, soustava je vyrovnaná a síť zůstává stabilní.</p>\n<h2>Spotřeba meziročně vzrostla o 34 procent</h2>\n<p>Podle Zarčeva je celostátní spotřeba elektřiny o 34 procent vyšší než před rokem a překonala i úroveň zaznamenanou během mimořádně chladného období v roce 2017. Přenosová soustava současnou zátěž zvládá, některé její prvky jsou však kvůli vysokému odběru namáhány více než obvykle.</p>\n<p>Situaci v Sofii komplikuje poruchová síť centrálního vytápění Toplofikacija. V některých čtvrtích zůstávají domácnosti bez tepla nebo teplé vody a více lidí proto současně používá elektrické přímotopy, klimatizace a bojlery. Mezi zasažené oblasti patří také Studentski grad. Právě další výrazný přesun k elektrickému vytápění by mohl zatížení ještě zvýšit.</p>\n<p>ESO podle zveřejněného vyjádření počítá také s možností dovézt v případě potřeby až 4000 megawattů díky propojení se sousedními soustavami. Varování tedy neznamená, že byly vyhlášeny plánované odstávky nebo že je bez proudu celé Bulharsko. Jde o upozornění na možné krátké lokální výpadky při přetížení, pokud spotřeba dál poroste.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Češi mířící v nejbližších dnech do Sofie nebo do horských oblastí nemusí cestu rušit. U ubytování v hlavním městě je ale rozumné před příjezdem ověřit, zda funguje vytápění a teplá voda, zvlášť pokud se objekt spoléhá na centrální dodávky. Hosté mohou zjistit také to, zda má hotel či apartmán záložní způsob topení a jak postupuje při krátkém výpadku proudu.</p>\n<p>Telefon a powerbanku je vhodné udržovat nabité, důležité jízdenky a adresu ubytování mít dostupné i bez internetu. Při výpadku nepoužívejte výtah a řiďte se pokyny provozovatele ubytování. Aktuální oznámení o poruchách je nejlepší kontrolovat u místního distributora elektřiny a správce objektu; celostátní varování samo o sobě nepotvrzuje problém na konkrétní adrese.</p>\n<p><strong>Zdroj:</strong> The Sofia Globe</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/12/07/bulgarias-electricity-system-operator-warns-of-risk-of-power-cuts-as-consumption-soars/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026120501,
       "type": "post",
       "slug": "bansko-otevrelo-lyzarsky-areal-prosinec-2026",
