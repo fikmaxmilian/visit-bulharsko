@@ -1,8 +1,77 @@
 {
-  "generatedAt": "2026-12-07T16:01:24.875183+00:00",
+  "generatedAt": "2026-12-10T12:01:22.240883+00:00",
   "mode": "fast-news-drafts",
   "policy": "External RSS is used only as source material. Publish short Czech own-words fast news with clear travel impact. No FAQ or mandatory image for fast updates.",
   "items": [
+    {
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Bulgaria's Tax Agency Targets Businesses in Bansko and Pamporovo, Finds Dozens of Breaches",
+      "excerpt": "The National Revenue Agency (NRA) found 65 violations during 115 inspections of businesses across Bulgaria in the 48 hours surrounding the December 8 student holiday, Strahil Donchev of the agency said. The inspections c",
+      "originalTitle": "Bulgaria's Tax Agency Targets Businesses in Bansko and Pamporovo, Finds Dozens of Breaches",
+      "originalExcerpt": "The National Revenue Agency (NRA) found 65 violations during 115 inspections of businesses across Bulgaria in the 48 hours surrounding the December 8 student holiday, Strahil Donchev of the agency said. The inspections covered hotels and other accommodation facilities, restaurants, bars and nightclubs, with particular attention paid to the winter resorts of Bansko and Pamporovo, where large numbers of students were celebrating. Businesses found in violation face fines of up to EUR 10,000 for a first offense and EUR 20,000 for repeat violations, Donchev said. ...",
+      "link": "https://www.novinite.com/view_news.php?id=241994",
+      "published": "2026-12-09T14:06:00+02:00",
+      "guid": "241994",
+      "relevanceScore": 15,
+      "relevanceKeywords": [
+        "bansko",
+        "pamporovo",
+        "holiday"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "praktická aktualita",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=241994"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgaria's Tax Agency Targets Businesses in Bansko and Pamporovo, Finds Dozens of Breaches\nPodklad: The National Revenue Agency (NRA) found 65 violations during 115 inspections of businesses across Bulgaria in the 48 hours surrounding the December 8 student holiday, Strahil Donchev of the agency said. The inspections covered hotels and other accommodation facilities, restaurants, bars and nightclubs, with particular attention paid to the winter resorts of Bansko and Pamporovo, where large numbers of students were celebrating. Businesses found in violation face fines of up to EUR 10,000 for a first offense and EUR 20,000 for repeat violations, Donchev said. ...\nOdkaz: https://www.novinite.com/view_news.php?id=241994"
+    },
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance",
+      "excerpt": "The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi",
+      "originalTitle": "Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance",
+      "originalExcerpt": "The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi",
+      "link": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/",
+      "published": "2026-12-07T15:58:50+00:00",
+      "guid": "https://sofiaglobe.com/?p=130159",
+      "relevanceScore": 9,
+      "relevanceKeywords": [
+        "sofia",
+        "airport"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "doprava / lety",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance\nPodklad: The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi\nOdkaz: https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
+    },
     {
       "source": "The Sofia Globe",
       "sourceUrl": "https://sofiaglobe.com/feed/",
@@ -139,40 +208,6 @@
         "sourceUrl": "https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/"
       },
       "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Bansko to open ski area on December 3\nPodklad: Bansko Ski Area will open on December 3 2026, the mountain resort said on its Facebook page. The Kolarski, Stara\nOdkaz: https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria’s Transport Minister peeved at Sofia Airport’s concession-holder",
-      "excerpt": "Bulgaria’s Transport Minister Georgi Peev harshly criticised the SOF Connect consortium, concession-holder of Vassil Levski Sofia Airport, saying that “if",
-      "originalTitle": "Bulgaria’s Transport Minister peeved at Sofia Airport’s concession-holder",
-      "originalExcerpt": "Bulgaria’s Transport Minister Georgi Peev harshly criticised the SOF Connect consortium, concession-holder of Vassil Levski Sofia Airport, saying that “if",
-      "link": "https://sofiaglobe.com/2026/12/01/bulgarias-transport-minister-peeved-at-sofia-airports-concession-holder/",
-      "published": "2026-12-01T10:17:44+00:00",
-      "guid": "https://sofiaglobe.com/?p=130072",
-      "relevanceScore": 9,
-      "relevanceKeywords": [
-        "sofia",
-        "airport"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "doprava / lety",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/01/bulgarias-transport-minister-peeved-at-sofia-airports-concession-holder/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Transport Minister peeved at Sofia Airport’s concession-holder\nPodklad: Bulgaria’s Transport Minister Georgi Peev harshly criticised the SOF Connect consortium, concession-holder of Vassil Levski Sofia Airport, saying that “if\nOdkaz: https://sofiaglobe.com/2026/12/01/bulgarias-transport-minister-peeved-at-sofia-airports-concession-holder/"
     }
   ],
   "errors": []

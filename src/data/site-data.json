@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121001,
+      "type": "post",
+      "slug": "dane-kontroly-hotely-restaurace-bansko-pamporovo-2026",
+      "path": "/dane-kontroly-hotely-restaurace-bansko-pamporovo-2026/",
+      "title": "Daňové kontroly v Bansku a Pamporovu odhalily desítky pochybení",
+      "excerpt": "Bulharská daňová správa při 115 kontrolách podniků zjistila 65 porušení pravidel. Inspektoři se zaměřili také na hotely, restaurace a bary v Bansku a Pamporovu.",
+      "date": "2026-12-10T00:00:00",
+      "modified": "2026-12-10T13:01:56+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Kontroly podniků v Bansku a Pamporovu",
+        "description": "Daňová správa při 115 kontrolách zjistila 65 porušení pravidel. Prověřovala také hotely, restaurace a bary v Bansku a Pamporovu."
+      },
+      "content": "<p>Bulharská Národní agentura pro příjmy zjistila během 115 kontrol podniků celkem 65 porušení pravidel. Dvoudenní akce proběhla v souvislosti se studentským svátkem 8. prosince a zaměřila se na ubytovací zařízení, restaurace, bary a noční kluby po celé zemi. Zvláštní pozornost inspektoři věnovali zimním střediskům Bansko a Pamporovo, která v tomto termínu navštívilo velké množství studentů.</p>\n<h2>Nejčastěji chyběly účtenky</h2>\n<p>Podle zástupce daňové správy Strahila Dončeva patřilo mezi nejběžnější prohřešky nevydání fiskální účtenky a rozdíly mezi záznamy v pokladně a skutečnou hotovostí. Ve třech případech kontroloři narazili na dokumenty, které pouze napodobovaly oficiální fiskální doklad.</p>\n<p>Inspektoři prověřovali také platby vstupného v nočních podnicích a úhrady restauračních menu. I zde zjistili případy, kdy zákazník doklad neobdržel. U části podniků si úřad vyžádal další dokumentaci, kterou teprve vyhodnotí; počet sankcí se proto ještě může změnit.</p>\n<p>Za první porušení může podnik podle zveřejněných informací dostat pokutu až 10 000 eur, při opakovaném provinění až 20 000 eur. Čísla 115 kontrol a 65 zjištění se vztahují na celou celostátní akci, nikoli výhradně na dvě uvedená lyžařská střediska. Zpráva rovněž neuvádí seznam konkrétních hotelů nebo restaurací.</p>\n<h2>Proč je to důležité pro Čechy mířící do Bulharska</h2>\n<p>Kontroly samy o sobě neznamenají omezení provozu středisek ani důvod rušit rezervaci. Pro návštěvníky jsou ale připomínkou, že si mají při platbě za ubytování, jídlo, vstup nebo další službu vyžádat řádný doklad. Ten může být důležitý při reklamaci nesprávně účtované částky nebo při sporu o poskytnutou službu. Účtenku je vhodné alespoň do odjezdu uschovat společně s potvrzením rezervace a platební transakcí.</p>\n<p>Čeští lyžaři by měli před zaplacením zkontrolovat konečnou cenu a podmínky rezervace a u vyšších částek dát přednost dohledatelné platbě kartou či převodem. Pokud podnik účtenku nevydá, nejde automaticky o důkaz, že je služba pro hosta nebezpečná, je však rozumné doklad aktivně požadovat. Aktuální kontrolní akce se týkala evidence tržeb a daňových povinností; nešlo o hodnocení kvality sjezdovek, hotelů ani gastronomie.</p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=241994",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026120702,
       "type": "post",
       "slug": "sefka-leteckeho-uradu-rezignovala-po-chaosu-letiste-sofie-2026",
