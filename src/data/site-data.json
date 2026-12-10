@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121002,
+      "type": "post",
+      "slug": "letiste-sofie-koncesionar-pokuta-prosinec-2026",
+      "path": "/letiste-sofie-koncesionar-pokuta-prosinec-2026/",
+      "title": "Bulharsko chystá maximální pokutu pro provozovatele letiště v Sofii",
+      "excerpt": "Bulharský stát chce udělit koncesionáři letiště v Sofii maximální smluvní sankci za nedostatky v provozu. Jednání s vlastníkem je naplánované na 15. prosince.",
+      "date": "2026-12-10T00:00:00",
+      "modified": "2026-12-10T17:02:04+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Letišti v Sofii hrozí maximální smluvní pokuta",
+        "description": "Bulharsko chystá maximální smluvní sankci pro koncesionáře letiště v Sofii. Jednání o nápravě a investicích proběhne 15. prosince."
+      },
+      "content": "<p>Bulharský stát připravuje maximální sankci pro koncesionáře letiště Vasila Levského v Sofii kvůli nedostatečnému plnění smlouvy. Ministr dopravy Georgi Peev oznámil tento krok 7. prosince jako další reakci na problémy, které se naplno projevily během silného sněžení a námrazy na konci listopadu. Letiště tehdy nezvládalo zimní provoz a cestující čelili zpožděním, rušení spojů i dlouhému čekání.</p>\n<h2>Sankce má dosáhnout smluvního maxima</h2>\n<p>Podle ministra stát využije nejvyšší postih, který umožňují koncesní podmínky a bulharský zákon o civilním letectví. Pokuta může činit až dvě procenta měsíčních příjmů z letištních poplatků. Peev odhadl její hodnotu na 120 000 až 160 000 eur. Současně uvedl, že taková částka podle něj neodpovídá závažnosti předchozích provozních nedostatků, smlouva však přísnější sankci v této fázi neumožňuje.</p>\n<p>Stát poslal vlastníkovi koncesionáře dopis se třemi hlavními požadavky. Žádá posílení řízení letiště, přednostní investice do vyšší kapacity a bezpečnosti a také plné placení koncesního poplatku. Nejde tedy jen o jednorázovou pokutu, ale také o tlak na změny ve správě a technickém zázemí největšího bulharského letiště.</p>\n<h2>Další jednání proběhne 15. prosince</h2>\n<p>Na 15. prosince je naplánována schůzka ministra dopravy s vlastníkem letištního koncesionáře. Peev připustil, že ukončení koncese zůstává jednou z možností, označil je však za krajní krok, který má přijít na řadu až po vyčerpání ostatních řešení. Vláda se podle něj nejprve pokusí dosáhnout dohody, která přinese měřitelné zlepšení pro stát i cestující.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Oznámená sankce sama o sobě neznamená omezení letového provozu ani změnu pravidel pro cestující. Pro Čechy cestující přes Sofii je důležitý především požadavek na investice do kapacity a bezpečnosti, protože právě technická a organizační připravenost rozhoduje o zvládání sněhu, námrazy a špičkového provozu.</p>\n<p>Při zimní cestě je nadále rozumné zkontrolovat stav letu u aerolinky ještě před odjezdem na letiště a počítat s časovou rezervou. Aktuální informace o odbavení je vhodné sledovat také v oficiálních kanálech letiště. Zpráva o pokutě neuvádí nové narušení provozu; jde o institucionální pokračování řešení listopadového kolapsu, nikoli o varování před právě probíhajícími komplikacemi.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/\" target=\"_blank\" rel=\"noopener noreferrer\">The Sofia Globe</a></p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121001,
       "type": "post",
       "slug": "dane-kontroly-hotely-restaurace-bansko-pamporovo-2026",
