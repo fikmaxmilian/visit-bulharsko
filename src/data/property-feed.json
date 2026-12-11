@@ -1,6 +1,6 @@
 {
   "source": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/publicExportFacebook/index/1002/",
-  "fetchedAt": "2026-12-10T12:06:46.516333+00:00",
+  "fetchedAt": "2026-12-11T12:05:51.161169+00:00",
   "items": [
     {
       "id": "38580",
@@ -20,26 +20,6 @@
       "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38563_17964237256.jpg",
       "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-dvoupokojovy-apartman-54-m-2-s-vyhledem-na-more-a-bazen-komplex-arkite-kosarica-bulharsko/38563?aff=l4todz91fb",
       "location": "Bulharsko",
-      "available": true
-    },
-    {
-      "id": "38562",
-      "title": "Zařízené studio 28 m² s balkonem – komplex Sunny Day 5, Slunečné pobřeží, Bulharsko",
-      "price": "42 500 EUR",
-      "priceNum": 42500,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38562_179642348512.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-28-m-2-s-balkonem-komplex-sunny-day-5-slunecne-pobrezi-bulharsko/38562?aff=l4todz91fb",
-      "location": "Slunečné pobřeží",
-      "available": true
-    },
-    {
-      "id": "38561",
-      "title": "Zařízené studio 28 m² – komplex Sunny Day 6, Slunečné pobřeží, Bulharsko",
-      "price": "39 500 EUR",
-      "priceNum": 39500,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38561_17964234716.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-28-m-2-komplex-sunny-day-6-slunecne-pobrezi-bulharsko/38561?aff=l4todz91fb",
-      "location": "Slunečné pobřeží",
       "available": true
     },
     {
@@ -160,16 +140,6 @@
       "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38450_179616124018.jpg",
       "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-dvoupokojovy-apartman-54-m-2-s-vyhledem-na-bazen-komplex-aphrodite-park-slunecne-pobrezi/38450?aff=l4todz91fb",
       "location": "Slunečné pobřeží",
-      "available": true
-    },
-    {
-      "id": "38449",
-      "title": "Zařízený dvoupokojový apartmán 55 m² bez poplatku za údržbu – centrum Slunečného pobřeží, Bulharsko",
-      "price": "84 500 EUR",
-      "priceNum": 84500,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38449_17961609471.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-dvoupokojovy-apartman-55-m-2-bez-poplatku-za-udrzbu-centrum-slunecneho-pobrezi-bulharsko/38449?aff=l4todz91fb",
-      "location": "Bulharsko",
       "available": true
     },
     {
@@ -360,6 +330,36 @@
       "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38033_7764065061.jpg",
       "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/dvoupokojovy-apartman-76-25-m-2-s-vyhledem-na-more-a-bazen-imperial-fort-club-sveti-vlas-bulharsko/38033?aff=l4todz91fb",
       "location": "Sveti Vlas",
+      "available": true
+    },
+    {
+      "id": "38029",
+      "title": "Zařízené studio 46 m², jen 50 metrů od pláže – komplex Chateau del Marina, Nesebar, Bulharsko",
+      "price": "90 000 EUR",
+      "priceNum": 90000,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38029_179537916717.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-46-m-2-jen-50-metru-od-plaze-komplex-chateau-del-marina-nesebar-bulharsko/38029?aff=l4todz91fb",
+      "location": "Nesebar",
+      "available": true
+    },
+    {
+      "id": "38025",
+      "title": "Dvoupokojový apartmán 78 m² s výhledem na moře, jen 20 metrů od pláže – komplex Marina Cape, Aheloy",
+      "price": "97 000 EUR",
+      "priceNum": 97000,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38025_179537796216.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/dvoupokojovy-apartman-78-m-2-s-vyhledem-na-more-jen-20-metru-od-plaze-komplex-marina-cape-aheloy/38025?aff=l4todz91fb",
+      "location": "Aheloy",
+      "available": true
+    },
+    {
+      "id": "38024",
+      "title": "Zařízené studio 35 m² s výhledem na moře, jen 20 metrů od pláže – komplex Marina Cape, Aheloy",
+      "price": "63 500 EUR",
+      "priceNum": 63500,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38024_179537792910.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-35-m-2-s-vyhledem-na-more-jen-20-metru-od-plaze-komplex-marina-cape-aheloy/38024?aff=l4todz91fb",
+      "location": "Aheloy",
       "available": true
     }
   ]
