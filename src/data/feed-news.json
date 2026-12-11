@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:01:25.753213+00:00",
+  "generatedAt": "2026-12-11T07:53:55.198001+00:00",
   "mode": "fast-news-drafts",
   "policy": "External RSS is used only as source material. Publish short Czech own-words fast news with clear travel impact. No FAQ or mandatory image for fast updates.",
   "items": [
@@ -10,18 +10,17 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria's Tax Agency Targets Businesses in Bansko and Pamporovo, Finds Dozens of Breaches",
-      "excerpt": "The National Revenue Agency (NRA) found 65 violations during 115 inspections of businesses across Bulgaria in the 48 hours surrounding the December 8 student holiday, Strahil Donchev of the agency said. The inspections c",
-      "originalTitle": "Bulgaria's Tax Agency Targets Businesses in Bansko and Pamporovo, Finds Dozens of Breaches",
-      "originalExcerpt": "The National Revenue Agency (NRA) found 65 violations during 115 inspections of businesses across Bulgaria in the 48 hours surrounding the December 8 student holiday, Strahil Donchev of the agency said. The inspections covered hotels and other accommodation facilities, restaurants, bars and nightclubs, with particular attention paid to the winter resorts of Bansko and Pamporovo, where large numbers of students were celebrating. Businesses found in violation face fines of up to EUR 10,000 for a first offense and EUR 20,000 for repeat violations, Donchev said. ...",
-      "link": "https://www.novinite.com/view_news.php?id=241994",
-      "published": "2026-12-09T14:06:00+02:00",
-      "guid": "241994",
-      "relevanceScore": 15,
+      "title": "200 Daily Trains: Private Operator Takes Over Rail Services in Northern and Southern Bulgaria",
+      "excerpt": "Private railway operator Ivkoni Express will introduce around 200 daily passenger services in northern and southern Bulgaria from December 13, using rolling stock supplied by Bulgarian State Railways (BDZ) while its own ",
+      "originalTitle": "200 Daily Trains: Private Operator Takes Over Rail Services in Northern and Southern Bulgaria",
+      "originalExcerpt": "Private railway operator Ivkoni Express will introduce around 200 daily passenger services in northern and southern Bulgaria from December 13, using rolling stock supplied by Bulgarian State Railways (BDZ) while its own fleet is being refurbished, the company's Board Chairman, Georgi Atanasov, said at a press conference at the BTA National Press Club. The two regions represent 14% and 11%, respectively, of public rail transport services. Ivkoni Express will use 50 train sets to serve the routes, consisting of 28 traction units and 50 carriages. ...",
+      "link": "https://www.novinite.com/view_news.php?id=242012",
+      "published": "2026-12-10T17:08:00+02:00",
+      "guid": "242012",
+      "relevanceScore": 8,
       "relevanceKeywords": [
-        "bansko",
-        "pamporovo",
-        "holiday"
+        "train",
+        "railway"
       ],
       "excludedSignals": [],
       "editorialAngle": "praktická aktualita",
@@ -34,9 +33,44 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=241994"
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242012"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgaria's Tax Agency Targets Businesses in Bansko and Pamporovo, Finds Dozens of Breaches\nPodklad: The National Revenue Agency (NRA) found 65 violations during 115 inspections of businesses across Bulgaria in the 48 hours surrounding the December 8 student holiday, Strahil Donchev of the agency said. The inspections covered hotels and other accommodation facilities, restaurants, bars and nightclubs, with particular attention paid to the winter resorts of Bansko and Pamporovo, where large numbers of students were celebrating. Businesses found in violation face fines of up to EUR 10,000 for a first offense and EUR 20,000 for repeat violations, Donchev said. ...\nOdkaz: https://www.novinite.com/view_news.php?id=241994"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: 200 Daily Trains: Private Operator Takes Over Rail Services in Northern and Southern Bulgaria\nPodklad: Private railway operator Ivkoni Express will introduce around 200 daily passenger services in northern and southern Bulgaria from December 13, using rolling stock supplied by Bulgarian State Railways (BDZ) while its own fleet is being refurbished, the company's Board Chairman, Georgi Atanasov, said at a press conference at the BTA National Press Club. The two regions represent 14% and 11%, respectively, of public rail transport services. Ivkoni Express will use 50 train sets to serve the routes, consisting of 28 traction units and 50 carriages. ...\nOdkaz: https://www.novinite.com/view_news.php?id=242012"
+    },
+    {
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Up to 8 Cm of Snow per Hour Forecast for Sofia Region on Friday",
+      "excerpt": "Rain and snow are forecast across Bulgaria on Friday, with snowfall in the Sofia region potentially reaching 5-8 centimeters per hour during the most intense periods, according to forecasts cited by Meteo Balkans and Met",
+      "originalTitle": "Up to 8 Cm of Snow per Hour Forecast for Sofia Region on Friday",
+      "originalExcerpt": "Rain and snow are forecast across Bulgaria on Friday, with snowfall in the Sofia region potentially reaching 5-8 centimeters per hour during the most intense periods, according to forecasts cited by Meteo Balkans and MeteoGrid Eu. Friday morning will bring occasional sunshine before clouds at middle and high altitudes spread from the west. By the afternoon, skies are expected to become overcast nationwide....",
+      "link": "https://www.novinite.com/view_news.php?id=242020",
+      "published": "2026-12-10T17:00:00+02:00",
+      "guid": "242020",
+      "relevanceScore": 8,
+      "relevanceKeywords": [
+        "sofia",
+        "snow",
+        "rain"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "počasí / bezpečnost",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242020"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Up to 8 Cm of Snow per Hour Forecast for Sofia Region on Friday\nPodklad: Rain and snow are forecast across Bulgaria on Friday, with snowfall in the Sofia region potentially reaching 5-8 centimeters per hour during the most intense periods, according to forecasts cited by Meteo Balkans and MeteoGrid Eu. Friday morning will bring occasional sunshine before clouds at middle and high altitudes spread from the west. By the afternoon, skies are expected to become overcast nationwide....\nOdkaz: https://www.novinite.com/view_news.php?id=242020"
     },
     {
       "source": "The Sofia Globe",

@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121101,
+      "type": "post",
+      "slug": "silne-snezeni-sofie-doprava-11-prosince-2026",
+      "path": "/silne-snezeni-sofie-doprava-11-prosince-2026/",
+      "title": "Sofii čeká silné sněžení, večer se může výrazně zhoršit doprava",
+      "excerpt": "V Sofii a okolí může v pátek večer intenzivně sněžit. Řidiči mají počítat s náledím, kolonami a možným dočasným uzavíráním silnic.",
+      "date": "2026-12-11T00:00:00",
+      "modified": "2026-12-11T08:55:06+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Sofii čeká silné sněžení a komplikace v dopravě",
+        "description": "Sofii a horské průsmyky čeká v pátek večer silné sněžení. Hrozí náledí, kolony a dočasné uzávěry; řidiči mají zvýšit opatrnost."
+      },
+      "content": "<p>Sofii, její okolí a část jihozápadního Bulharska může v pátek 11. prosince večer zasáhnout intenzivní sněžení. Předpovědi citované agenturou Novinite upozorňují, že během nejsilnějších srážek může v sofijské oblasti přibývat 5 až 8 centimetrů sněhu za hodinu. Podmínky na silnicích se mají výrazně zhoršovat večer a v noci na sobotu 12. prosince.</p>\n<h2>Největší potíže se čekají u Sofie a v průsmycích</h2>\n<p>Ráno má být na části území ještě slunečné, během dne se však od západu zatáhne. Déšť a sníh mají postupovat od západu až severozápadu. V Sofii se očekává noční minimum kolem −3 °C a denní maximum přibližně 3 °C, takže se na komunikacích může tvořit náledí.</p>\n<p>Za nejrizikovější oblasti označují meteorologické modely okolí hlavního města, horské průsmyky a části jihozápadního Bulharska. Zvláštní opatrnost je doporučena v průsmycích Petrohan a Vitinja a na silnici směrem na Pernik. V Petrohanu a okolí Vitinji může podle modelového odhadu napadnout přibližně 16 centimetrů sněhu; místy se mohou tvořit závěje. Jde o předpověď, která se může s dalšími aktualizacemi změnit.</p>\n<p>Rychlé přibývání sněhu může zhoršit viditelnost a komplikovat údržbu ulic, hlavních tahů i dálnic. Předpověď proto počítá s možností kolon, zdržení, namrzlých úseků a dočasných uzavírek. Zatím nejde o potvrzené plošné omezení dopravy ani o oznámenou uzávěru konkrétního tahu.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Češi, kteří v pátek večer přijíždějí do Sofie autem, pokračují do zimních středisek nebo přejíždějí horské průsmyky, by si měli nechat časovou rezervu a před odjezdem zkontrolovat aktuální stav trasy. Zimní výbava je v těchto podmínkách zásadní; na horských úsecích se mohou hodit také sněhové řetězy.</p>\n<p>Cestující na letiště v Sofii by měli sledovat stav svého letu přímo u dopravce a vyrazit k terminálu s předstihem. Samotná předpověď automaticky neznamená rušení letů, silné sněžení však může zpomalit cestu na letiště i pozemní odbavení. Na pobřeží Černého moře má být situace mírnější: očekává se přibývání oblačnosti, slabý vítr a maxima kolem 8 až 9 °C.</p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242020",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121002,
       "type": "post",
       "slug": "letiste-sofie-koncesionar-pokuta-prosinec-2026",
