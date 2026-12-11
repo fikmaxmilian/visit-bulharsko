@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121102,
+      "type": "post",
+      "slug": "ivkoni-express-prebira-vlaky-bulharsko-prosinec-2026",
+      "path": "/ivkoni-express-prebira-vlaky-bulharsko-prosinec-2026/",
+      "title": "Soukromý dopravce převezme část vlakových spojů v Bulharsku",
+      "excerpt": "Ivkoni Express začne od 13. prosince zajišťovat přibližně 200 vlakových spojů denně na severu a jihu Bulharska. Cestující si mají před jízdou ověřit dopravce i podmínky odbavení.",
+      "date": "2026-12-11T00:00:00",
+      "modified": "2026-12-11T13:04:00+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Ivkoni Express převezme část vlaků v Bulharsku",
+        "description": "Ivkoni Express od 13. prosince převezme asi 200 denních vlakových spojů na severu a jihu Bulharska. Co změna znamená pro cestující."
+      },
+      "content": "<p>Na bulharskou železnici vstoupí v neděli 13. prosince ve větším rozsahu soukromý osobní dopravce Ivkoni Express. Podle informací zveřejněných agenturou Novinite má denně zajišťovat přibližně 200 spojů v severní a jižní části země. Pro cestující jde o praktickou změnu, protože na části regionálních cest už nemusí být provozovatelem státní společnost BDŽ.</p>\n<h2>Nový dopravce využije soupravy od BDŽ</h2>\n<p>Ivkoni Express má pro zahájení provozu použít vozidla poskytnutá státními drahami BDŽ, zatímco vlastní vozový park prochází obnovou. Předseda představenstva společnosti Georgi Atanasov uvedl, že dopravce počítá s 50 vlakovými soupravami. Tvořit je má 28 hnacích vozidel a 50 osobních vozů.</p>\n<p>Severní soubor spojů podle zveřejněných údajů představuje zhruba 14 procent a jižní soubor asi 11 procent veřejné železniční dopravy v Bulharsku. Zpráva neuvádí úplný seznam jednotlivých linek ani konkrétní změny jízdních řádů. Cestující by proto neměli z oznámení vyvozovat, že se mění všechny vlaky na severu či jihu země.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Změna se může dotknout návštěvníků, kteří po Bulharsku pokračují regionálními vlaky, například mezi většími městy a menšími turistickými cíli. Samotné převzetí provozu neznamená automaticky rušení spojů, před cestou je však vhodné zkontrolovat aktuální jízdní řád, název dopravce a způsob nákupu nebo kontroly jízdenky. Zvláštní pozornost si zaslouží přestupy, u nichž na sebe navazují spoje různých provozovatelů.</p>\n<p>V prvních dnech nového uspořádání je rozumné dorazit na nádraží s časovou rezervou a řídit se informacemi na odjezdových tabulích. Pokud cestující kupuje jízdenku předem, měl by si ověřit, že platí také ve vlaku Ivkoni Express a zda nejsou potřeba další doklady či rezervace. U delších tras je bezpečnější ověřit spojení přímo v aktuálních vyhledávačích dopravců nebo na pokladně, nikoli pouze podle staršího itineráře.</p>\n<p>Nasazení zapůjčených souprav zároveň znamená, že se vzhled vlaků nemusí okamžitě výrazně lišit od dosavadních spojů BDŽ. Rozhodující bude označení konkrétního vlaku a informace v jízdním řádu. Zdrojová zpráva neuvádí změnu cen ani pravidel pro zavazadla, proto je vhodné tyto podmínky před odjezdem ověřit.</p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242012",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121101,
       "type": "post",
       "slug": "silne-snezeni-sofie-doprava-11-prosince-2026",
