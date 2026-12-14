@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:01:24.527130+00:00",
+  "generatedAt": "2026-12-14T12:01:18.907974+00:00",
   "mode": "fast-news-drafts",
   "policy": "External RSS is used only as source material. Publish short Czech own-words fast news with clear travel impact. No FAQ or mandatory image for fast updates.",
   "items": [
@@ -10,17 +10,17 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "200 Daily Trains: Private Operator Takes Over Rail Services in Northern and Southern Bulgaria",
-      "excerpt": "Private railway operator Ivkoni Express will introduce around 200 daily passenger services in northern and southern Bulgaria from December 13, using rolling stock supplied by Bulgarian State Railways (BDZ) while its own ",
-      "originalTitle": "200 Daily Trains: Private Operator Takes Over Rail Services in Northern and Southern Bulgaria",
-      "originalExcerpt": "Private railway operator Ivkoni Express will introduce around 200 daily passenger services in northern and southern Bulgaria from December 13, using rolling stock supplied by Bulgarian State Railways (BDZ) while its own fleet is being refurbished, the company's Board Chairman, Georgi Atanasov, said at a press conference at the BTA National Press Club. The two regions represent 14% and 11%, respectively, of public rail transport services. Ivkoni Express will use 50 train sets to serve the routes, consisting of 28 traction units and 50 carriages. ...",
-      "link": "https://www.novinite.com/view_news.php?id=242012",
-      "published": "2026-12-10T17:08:00+02:00",
-      "guid": "242012",
+      "title": "Rescuers Find Two People Alive After Malyovitsa Avalanche",
+      "excerpt": "Two people were buried by an avalanche in the Malyovitsa area of the Rila Mountains but were rescued alive without serious injuries, the Mountain Rescue Service (MRS) told NOVA and BNR, while a separate avalanche buried ",
+      "originalTitle": "Rescuers Find Two People Alive After Malyovitsa Avalanche",
+      "originalExcerpt": "Two people were buried by an avalanche in the Malyovitsa area of the Rila Mountains but were rescued alive without serious injuries, the Mountain Rescue Service (MRS) told NOVA and BNR, while a separate avalanche buried another person in the Pirin Mountains above Bansko. The avalanche near Malyovitsa Peak occurred at around 1:00 p.m....",
+      "link": "https://www.novinite.com/view_news.php?id=242050",
+      "published": "2026-12-13T17:50:53+02:00",
+      "guid": "242050",
       "relevanceScore": 8,
       "relevanceKeywords": [
-        "train",
-        "railway"
+        "bansko",
+        "rila"
       ],
       "excludedSignals": [],
       "editorialAngle": "praktická aktualita",
@@ -33,9 +33,9 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=242012"
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242050"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: 200 Daily Trains: Private Operator Takes Over Rail Services in Northern and Southern Bulgaria\nPodklad: Private railway operator Ivkoni Express will introduce around 200 daily passenger services in northern and southern Bulgaria from December 13, using rolling stock supplied by Bulgarian State Railways (BDZ) while its own fleet is being refurbished, the company's Board Chairman, Georgi Atanasov, said at a press conference at the BTA National Press Club. The two regions represent 14% and 11%, respectively, of public rail transport services. Ivkoni Express will use 50 train sets to serve the routes, consisting of 28 traction units and 50 carriages. ...\nOdkaz: https://www.novinite.com/view_news.php?id=242012"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Rescuers Find Two People Alive After Malyovitsa Avalanche\nPodklad: Two people were buried by an avalanche in the Malyovitsa area of the Rila Mountains but were rescued alive without serious injuries, the Mountain Rescue Service (MRS) told NOVA and BNR, while a separate avalanche buried another person in the Pirin Mountains above Bansko. The avalanche near Malyovitsa Peak occurred at around 1:00 p.m....\nOdkaz: https://www.novinite.com/view_news.php?id=242050"
     },
     {
       "source": "Novinite / Sofia News Agency",
@@ -44,18 +44,53 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Up to 8 Cm of Snow per Hour Forecast for Sofia Region on Friday",
-      "excerpt": "Rain and snow are forecast across Bulgaria on Friday, with snowfall in the Sofia region potentially reaching 5-8 centimeters per hour during the most intense periods, according to forecasts cited by Meteo Balkans and Met",
-      "originalTitle": "Up to 8 Cm of Snow per Hour Forecast for Sofia Region on Friday",
-      "originalExcerpt": "Rain and snow are forecast across Bulgaria on Friday, with snowfall in the Sofia region potentially reaching 5-8 centimeters per hour during the most intense periods, according to forecasts cited by Meteo Balkans and MeteoGrid Eu. Friday morning will bring occasional sunshine before clouds at middle and high altitudes spread from the west. By the afternoon, skies are expected to become overcast nationwide....",
-      "link": "https://www.novinite.com/view_news.php?id=242020",
-      "published": "2026-12-10T17:00:00+02:00",
-      "guid": "242020",
+      "title": "Radev: Bulgaria Will Join OECD in 2027",
+      "excerpt": "Prime Minister Rumen Radev said Bulgaria could face a delay in joining the Organisation for Economic Co-operation and Development (OECD) because of ongoing dialogue between the United States and the European Union, but e",
+      "originalTitle": "Radev: Bulgaria Will Join OECD in 2027",
+      "originalExcerpt": "Prime Minister Rumen Radev said Bulgaria could face a delay in joining the Organisation for Economic Co-operation and Development (OECD) because of ongoing dialogue between the United States and the European Union, but expressed confidence that the country would become a member in 2027. Speaking at the Powers Summit at Sofia Tech Park, Radev commented on the possible postponement of Bulgaria's, Romania's and Croatia's accession. His remarks followed an earlier statement by Croatian Prime Minister Andrej Plenković that the United States was blocking the three countries' membership bids because ",
+      "link": "https://www.novinite.com/view_news.php?id=242027",
+      "published": "2026-12-13T09:29:00+02:00",
+      "guid": "242027",
       "relevanceScore": 8,
       "relevanceKeywords": [
         "sofia",
-        "snow",
-        "rain"
+        "delay"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "praktická aktualita",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242027"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Radev: Bulgaria Will Join OECD in 2027\nPodklad: Prime Minister Rumen Radev said Bulgaria could face a delay in joining the Organisation for Economic Co-operation and Development (OECD) because of ongoing dialogue between the United States and the European Union, but expressed confidence that the country would become a member in 2027. Speaking at the Powers Summit at Sofia Tech Park, Radev commented on the possible postponement of Bulgaria's, Romania's and Croatia's accession. His remarks followed an earlier statement by Croatian Prime Minister Andrej Plenković that the United States was blocking the three countries' membership bids because \nOdkaz: https://www.novinite.com/view_news.php?id=242027"
+    },
+    {
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Heavy Snowfall Disrupts Traffic as Bulgaria Deploys 340 Road-Clearing Vehicles",
+      "excerpt": "Sofia Municipality said 140 snow-clearing vehicles were operating across the capital as snowfall continued, with work focused on public transport routes, hazardous and steep sections, major roads and residential streets.",
+      "originalTitle": "Heavy Snowfall Disrupts Traffic as Bulgaria Deploys 340 Road-Clearing Vehicles",
+      "originalExcerpt": "Sofia Municipality said 140 snow-clearing vehicles were operating across the capital as snowfall continued, with work focused on public transport routes, hazardous and steep sections, major roads and residential streets. Anti-icing treatments and snow removal are also underway at public transport stops, approaches to underpasses and sidewalks. Overnight, teams treated roads in all Sofia districts, along the southern arc of the Sofia Ring Road, on public transport routes and on municipal roads in Pancharevo, Bankya, Vrabnitsa, Novi Iskar, Kremikovtsi and Ovcha Kupel. ...",
+      "link": "https://www.novinite.com/view_news.php?id=242047",
+      "published": "2026-12-12T11:09:36+02:00",
+      "guid": "242047",
+      "relevanceScore": 12,
+      "relevanceKeywords": [
+        "sofia",
+        "traffic",
+        "road",
+        "snow"
       ],
       "excludedSignals": [],
       "editorialAngle": "počasí / bezpečnost",
@@ -68,9 +103,43 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=242020"
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242047"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Up to 8 Cm of Snow per Hour Forecast for Sofia Region on Friday\nPodklad: Rain and snow are forecast across Bulgaria on Friday, with snowfall in the Sofia region potentially reaching 5-8 centimeters per hour during the most intense periods, according to forecasts cited by Meteo Balkans and MeteoGrid Eu. Friday morning will bring occasional sunshine before clouds at middle and high altitudes spread from the west. By the afternoon, skies are expected to become overcast nationwide....\nOdkaz: https://www.novinite.com/view_news.php?id=242020"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Heavy Snowfall Disrupts Traffic as Bulgaria Deploys 340 Road-Clearing Vehicles\nPodklad: Sofia Municipality said 140 snow-clearing vehicles were operating across the capital as snowfall continued, with work focused on public transport routes, hazardous and steep sections, major roads and residential streets. Anti-icing treatments and snow removal are also underway at public transport stops, approaches to underpasses and sidewalks. Overnight, teams treated roads in all Sofia districts, along the southern arc of the Sofia Ring Road, on public transport routes and on municipal roads in Pancharevo, Bankya, Vrabnitsa, Novi Iskar, Kremikovtsi and Ovcha Kupel. ...\nOdkaz: https://www.novinite.com/view_news.php?id=242047"
+    },
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Bulgaria’s Pamporovo to open 2026/27 winter season on December 11",
+      "excerpt": "Bulgaria’s mountain resort of Pamporovo will officially open its 2026/2027 winter season on December 11, the resort said. To celebrate",
+      "originalTitle": "Bulgaria’s Pamporovo to open 2026/27 winter season on December 11",
+      "originalExcerpt": "Bulgaria’s mountain resort of Pamporovo will officially open its 2026/2027 winter season on December 11, the resort said. To celebrate",
+      "link": "https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/",
+      "published": "2026-12-10T10:59:42+00:00",
+      "guid": "https://sofiaglobe.com/?p=130211",
+      "relevanceScore": 10,
+      "relevanceKeywords": [
+        "pamporovo",
+        "resort"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "turismus / pobřeží",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Pamporovo to open 2026/27 winter season on December 11\nPodklad: Bulgaria’s mountain resort of Pamporovo will officially open its 2026/2027 winter season on December 11, the resort said. To celebrate\nOdkaz: https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/"
     },
     {
       "source": "The Sofia Globe",
@@ -105,143 +174,6 @@
         "sourceUrl": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
       },
       "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance\nPodklad: The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi\nOdkaz: https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Sofia Airport snow debacle: head of Bulgaria’s Civil Aviation Administration resigns",
-      "excerpt": "The Director General of the Civil Aviation Administration General Directorate, Anelia Marinova, has submitted her resignation, taking responsibility in connection",
-      "originalTitle": "Sofia Airport snow debacle: head of Bulgaria’s Civil Aviation Administration resigns",
-      "originalExcerpt": "The Director General of the Civil Aviation Administration General Directorate, Anelia Marinova, has submitted her resignation, taking responsibility in connection",
-      "link": "https://sofiaglobe.com/2026/12/04/sofia-airport-snow-debacle-head-of-bulgarias-civil-aviation-administration-resigns/",
-      "published": "2026-12-04T11:16:31+00:00",
-      "guid": "https://sofiaglobe.com/?p=130140",
-      "relevanceScore": 13,
-      "relevanceKeywords": [
-        "sofia",
-        "airport",
-        "snow"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "doprava / lety",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/04/sofia-airport-snow-debacle-head-of-bulgarias-civil-aviation-administration-resigns/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Sofia Airport snow debacle: head of Bulgaria’s Civil Aviation Administration resigns\nPodklad: The Director General of the Civil Aviation Administration General Directorate, Anelia Marinova, has submitted her resignation, taking responsibility in connection\nOdkaz: https://sofiaglobe.com/2026/12/04/sofia-airport-snow-debacle-head-of-bulgarias-civil-aviation-administration-resigns/"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgarian PM pressures Sofia Airport concessionaire on payments",
-      "excerpt": "The requirements for Vassil Levski Sofia Airport should not be limited solely to improving the management, it is also necessary",
-      "originalTitle": "Bulgarian PM pressures Sofia Airport concessionaire on payments",
-      "originalExcerpt": "The requirements for Vassil Levski Sofia Airport should not be limited solely to improving the management, it is also necessary",
-      "link": "https://sofiaglobe.com/2026/12/03/bulgarian-pm-pressures-sofia-airport-concessionaire-on-payments/",
-      "published": "2026-12-03T09:41:27+00:00",
-      "guid": "https://sofiaglobe.com/?p=130101",
-      "relevanceScore": 9,
-      "relevanceKeywords": [
-        "sofia",
-        "airport"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "doprava / lety",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/03/bulgarian-pm-pressures-sofia-airport-concessionaire-on-payments/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgarian PM pressures Sofia Airport concessionaire on payments\nPodklad: The requirements for Vassil Levski Sofia Airport should not be limited solely to improving the management, it is also necessary\nOdkaz: https://sofiaglobe.com/2026/12/03/bulgarian-pm-pressures-sofia-airport-concessionaire-on-payments/"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria’s Transport Minister axes railway bosses after snow chaos",
-      "excerpt": "Bulgaria’s Transport Minister Georgi Peev dismissed on December 2 the heads of the National Railway Infrastructure Company and state railways",
-      "originalTitle": "Bulgaria’s Transport Minister axes railway bosses after snow chaos",
-      "originalExcerpt": "Bulgaria’s Transport Minister Georgi Peev dismissed on December 2 the heads of the National Railway Infrastructure Company and state railways",
-      "link": "https://sofiaglobe.com/2026/12/02/bulgarias-transport-minister-axes-railway-bosses-after-snow-chaos/",
-      "published": "2026-12-02T15:19:42+00:00",
-      "guid": "https://sofiaglobe.com/?p=130094",
-      "relevanceScore": 8,
-      "relevanceKeywords": [
-        "railway",
-        "snow"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "počasí / bezpečnost",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/02/bulgarias-transport-minister-axes-railway-bosses-after-snow-chaos/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Transport Minister axes railway bosses after snow chaos\nPodklad: Bulgaria’s Transport Minister Georgi Peev dismissed on December 2 the heads of the National Railway Infrastructure Company and state railways\nOdkaz: https://sofiaglobe.com/2026/12/02/bulgarias-transport-minister-axes-railway-bosses-after-snow-chaos/"
-    },
-    {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
-      "category": "zpravy-bulharsko",
-      "language": "en",
-      "status": "draft",
-      "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria’s Bansko to open ski area on December 3",
-      "excerpt": "Bansko Ski Area will open on December 3 2026, the mountain resort said on its Facebook page. The Kolarski, Stara",
-      "originalTitle": "Bulgaria’s Bansko to open ski area on December 3",
-      "originalExcerpt": "Bansko Ski Area will open on December 3 2026, the mountain resort said on its Facebook page. The Kolarski, Stara",
-      "link": "https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/",
-      "published": "2026-12-02T09:45:54+00:00",
-      "guid": "https://sofiaglobe.com/?p=130085",
-      "relevanceScore": 10,
-      "relevanceKeywords": [
-        "bansko",
-        "resort"
-      ],
-      "excludedSignals": [],
-      "editorialAngle": "turismus / pobřeží",
-      "fastNewsDraft": {
-        "decision": "draft",
-        "slug": "",
-        "seoTitle": "",
-        "metaDescription": "",
-        "h1": "",
-        "excerpt": "",
-        "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/"
-      },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Bansko to open ski area on December 3\nPodklad: Bansko Ski Area will open on December 3 2026, the mountain resort said on its Facebook page. The Kolarski, Stara\nOdkaz: https://sofiaglobe.com/2026/12/02/bulgarias-bansko-to-open-ski-area-on-december-3/"
     }
   ],
   "errors": []

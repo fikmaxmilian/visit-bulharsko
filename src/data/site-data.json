@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121401,
+      "type": "post",
+      "slug": "laviny-malyovitsa-bansko-prosinec-2026",
+      "path": "/laviny-malyovitsa-bansko-prosinec-2026/",
+      "title": "Laviny zasáhly oblasti Malyovitsa a Bansko, horští záchranáři varují před rizikem",
+      "excerpt": "V pohoří Rila vyprostili dva lidi z laviny bez vážných zranění, další lavina zasáhla oblast nad Banskem. Návštěvníci hor mají pečlivě ověřovat podmínky a neopouštět zabezpečené trasy.",
+      "date": "2026-12-14T00:00:00",
+      "modified": "2026-12-14T13:01:56+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Laviny u Malyovitsy a Banska: upozornění pro turisty",
+        "description": "Laviny zasáhly oblast Malyovitsy v pohoří Rila a svahy nad Banskem. Horská služba už dříve upozornila na riziko ve vysokých polohách."
+      },
+      "content": "<p>Dvě lavinové události zasáhly v sobotu 13. prosince bulharské hory. V oblasti Malyovitsy v pohoří Rila zavalil sníh dva členy skupiny turistů, oba se však podařilo vyprostit živé a podle zveřejněných informací neutrpěli vážná zranění. Další lavina byla hlášena v pohoří Pirin nad lyžařským střediskem Bansko.</p>\n<h2>Dva lidi u Malyovitsy vyprostil člen skupiny</h2>\n<p>Podle agentury Novinite, která cituje bulharskou Horskou záchrannou službu a místní média NOVA a BNR, se lavina poblíž vrcholu Malyovitsa uvolnila přibližně ve 13 hodin. Sesuv měla spustit skupina turistů a sníh zachytil dva její členy. Třetí člověk je dokázal ze sněhu vyprostit ještě před příjezdem další pomoci.</p>\n<p>Malyovitsa leží v severozápadní části pohoří Rila a patří mezi vyhledávané cíle zkušenějších horských turistů. Zimní podmínky zde ale mohou být výrazně náročnější než v údolích nebo na upravených sjezdovkách.</p>\n<h2>Záchranná akce byla hlášena také nad Banskem</h2>\n<p>Samostatná lavina zasáhla svahy v Pirinu nad Banskem a podle první zprávy zavalila jednoho člověka. V době zveřejnění zdroje probíhala pozemní záchranná operace; místo nebylo dostupné pro leteckou záchrannou službu. Novinite ve své zprávě neuvedla konečný výsledek zásahu, a proto jej nelze bezpečně uzavírat.</p>\n<p>Horská záchranná služba už na začátku prosince upozornila na lavinové nebezpečí ve vysokých horských polohách. Samotný provoz lyžařského areálu neznamená, že jsou bezpečné také volné svahy, hřebeny nebo neznačený terén mimo zabezpečené tratě.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Češi mířící do Banska, Rily nebo Pirinu by měli před túrou či skialpinistickým výletem ověřit aktuální lavinovou situaci u bulharské Horské záchranné služby a sledovat pokyny střediska. Bez místní znalosti, odpovídající výbavy a zkušeností není bezpečné vstupovat do volného zasněženého terénu.</p>\n<p>Praktické je sdělit trasu ubytovateli nebo blízkým, nevyrážet samostatně a počítat s tím, že mobilní signál ani rychlý zásah vrtulníku nemusí být v odlehlých úsecích dostupný. Při zhoršení počasí nebo vyhlášení zvýšeného rizika je vhodné zůstat na otevřených, kontrolovaných sjezdovkách a horský program odložit.</p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242050",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121102,
       "type": "post",
       "slug": "ivkoni-express-prebira-vlaky-bulharsko-prosinec-2026",
