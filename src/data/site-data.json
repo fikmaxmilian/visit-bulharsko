@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121402,
+      "type": "post",
+      "slug": "pamporovo-zahajeni-zimni-sezony-prosinec-2026",
+      "path": "/pamporovo-zahajeni-zimni-sezony-prosinec-2026/",
+      "title": "Pamporovo zahájilo zimní sezonu, do 18. prosince nabízí skipasy s 50% slevou",
+      "excerpt": "Lyžařské středisko Pamporovo otevřelo sezonu 11. prosince s osmi plánovanými sjezdovkami a čtyřmi lanovkami. Do 18. prosince platí poloviční ceny vybraných skipasů.",
+      "date": "2026-12-14T00:00:00",
+      "modified": "2026-12-14T17:01:54+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Pamporovo zahájilo sezonu se slevou na skipasy",
+        "description": "Pamporovo otevřelo zimní sezonu 11. prosince. Do 18. prosince nabízí 50% slevu na vybrané skipasy; v provozu jsou první sjezdovky a lanovky."
+      },
+      "content": "<p>Bulharské lyžařské středisko Pamporovo zahájilo v pátek 11. prosince zimní sezonu 2026/2027. Na úvod připravilo týdenní cenovou akci: do 18. prosince včetně nabízí vybrané skipasy za polovinu standardní sezonní ceny. Sleva podle oznámení resortu platí pro všechny věkové skupiny.</p>\n<h2>Otevřelo osm sjezdovek a čtyři lanovky</h2>\n<p>Podle přehledu zveřejněného serverem The Sofia Globe byly pro začátek sezony naplánovány sjezdovky Yazovira, obchvat Small Wall, Tourist, dvě tratě Snezhanka, Delyovo Dere, Kartola a Stoykite. Návštěvníky obsluhují čtyři lanovky spojující autobusové nádraží, Studenets, Malinu, Stoykite a vrchol Snezhanka.</p>\n<p>Pro nejmladší návštěvníky jsou v provozu dětské dopravní pásy ve střediscích Studenets a Malina a malý vlek Snezhanka. Otevřely také půjčovny a úschovny lyžařského vybavení u autobusového nádraží, ve Studenets a v Malině.</p>\n<p>Lanovky mají podle zveřejněného programu jezdit denně od 8:45 do 16:30. Pokladny otevírají v 8:30 a zavírají rovněž v 16:30. Rozsah provozu se ale může měnit podle sněhových a povětrnostních podmínek, proto je vhodné před cestou ověřit aktuální seznam otevřených tratí přímo u střediska.</p>\n<h2>Poloviční cena platí jen omezenou dobu</h2>\n<p>Akce od 11. do 18. prosince se vztahuje na nedělní dopolední a odpolední půldenní skipasy a také na jednodenní, dvoudenní a třídenní permanentky. Resort ve zdrojové zprávě neuvádí, že by sleva automaticky platila na všechny další typy jízdenek nebo doplňkové služby. Při nákupu je proto důležité zkontrolovat konkrétní tarif a jeho platnost.</p>\n<p>Samostatný lyžařský areál Mechi Chal má otevřít 19. prosince. Na stejný den plánují oficiální zahájení zimní sezony také další známá bulharská střediska Bansko a Borovets.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Pro Čechy plánující předvánoční lyžování může být Pamporovo cenově zajímavou možností, zejména při pobytu do 18. prosince. Začátek sezony však obvykle znamená omezenější nabídku tratí než v hlavní zimě. Před odjezdem se vyplatí ověřit sněhové podmínky, provoz lanovek i aktuální ceny a počítat s tím, že nabídka se může během dne změnit. Při cestě autem je vhodná plná zimní výbava a časová rezerva pro horské silnice v pohoří Rodopy.</p>",
+      "sourceUrl": "https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121401,
       "type": "post",
       "slug": "laviny-malyovitsa-bansko-prosinec-2026",
