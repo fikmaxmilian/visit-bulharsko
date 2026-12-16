@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121602,
+      "type": "post",
+      "slug": "nesebar-primorsko-eurovision-2027-turismus",
+      "path": "/nesebar-primorsko-eurovision-2027-turismus/",
+      "title": "Nesebar a Primorsko chystají turistické akce kolem Eurovision 2027",
+      "excerpt": "Podnikatelé v Nesebaru a Primorsku jednají o doprovodných akcích k Eurovision 2027 v Burgasu. Region chce kulturní událost využít k přilákání návštěvníků také do okolních letovisek.",
+      "date": "2026-12-16T00:00:00",
+      "modified": "2026-12-16T17:01:01+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Nesebar a Primorsko se chystají na Eurovision 2027",
+        "description": "Nesebar a Primorsko připravují turistické aktivity kolem Eurovision 2027 v Burgasu. Co může květnová akce znamenat pro návštěvníky pobřeží."
+      },
+      "content": "<p>Přímořská letoviska Nesebar a Primorsko chtějí využít pořádání Eurovision 2027 v Burgasu k podpoře turistiky na jižním pobřeží Bulharska. Místní podnikatelé a samosprávy proto jednají o vlastních akcích, které by rozšířily doprovodný program soutěže a přivedly návštěvníky také mimo samotný Burgas.</p>\n<h2>Do příprav se zapojují hotely i restaurace</h2>\n<p>Podle agentury Novinite se mají zástupci cestovního ruchu v Nesebaru setkat s představiteli Evropské vysílací unie, která soutěž organizuje. Jednání v multifunkčním sále centra Artium je zaměřené na možnosti zapojení místních firem do programu spojeného s akcí, kterou má Burgas a okolní region hostit v květnu 2027.</p>\n<p>Další schůzka je naplánovaná v budově městské rady v Primorsku. Pozvání dostali majitelé a vedoucí hotelů, dalších ubytovacích zařízení, restaurací, kaváren, barů a klubů. Účastníci mají probírat vlastní události a iniciativy, které by se mohly stát součástí doprovodného programu. Jedním z cílů je přilákat více hostů nejen do Primorska, ale také do sousedního Kitenu.</p>\n<p>Zveřejněná informace zatím neobsahuje konkrétní seznam koncertů, festivalů ani jiných akcí. Jde o přípravnou fázi, ve které obce a podnikatelé teprve hledají možné formy spolupráce. Návštěvníci by proto zatím neměli počítat s pevně potvrzeným programem v jednotlivých letoviscích.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Češi, kteří plánují cestu na jižní bulharské pobřeží v květnu 2027, by měli sledovat vývoj programu i dostupnost ubytování. Pokud se doprovodné akce rozšíří z Burgasu do Nesebaru, Primorska a Kitenu, může být v obvyklé předsezoně v regionu více návštěvníků a vyšší poptávka po hotelích, restauracích i místní dopravě.</p>\n<p>Současně může jít o zajímavou příležitost spojit pobyt u Černého moře s kulturním programem. Praktické rezervace je ale rozumné dělat až podle potvrzených termínů a podmínek konkrétních akcí. Před nákupem dopravy a ubytování se vyplatí porovnat oficiální program pořadatelů s informacemi jednotlivých obcí a poskytovatelů služeb. Samotná jednání podnikatelů ještě neznamenají, že už byly oznámeny změny dopravy, uzávěry nebo zvláštní režim v letoviscích.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://www.novinite.com/view_news.php?id=242058\" rel=\"nofollow noopener\" target=\"_blank\">Novinite / Sofia News Agency</a></p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242058",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121601,
       "type": "post",
       "slug": "wizz-air-sofie-kutaisi-kveten-2027",
