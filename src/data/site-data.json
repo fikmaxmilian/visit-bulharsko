@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121701,
+      "type": "post",
+      "slug": "bulharsko-vysetruje-utoky-kriticka-infrastruktura-2026",
+      "path": "/bulharsko-vysetruje-utoky-kriticka-infrastruktura-2026/",
+      "title": "Bulharsko vyšetřuje dva případy útoků na telekomunikační infrastrukturu",
+      "excerpt": "Bulharské úřady vyšetřují přípravu žhářských útoků v Burgasu a samostatný požár zařízení v Sofii. Pro cestovatele zatím nebylo oznámeno omezení dopravy ani běžných telekomunikačních služeb.",
+      "date": "2026-12-17T00:00:00",
+      "modified": "2026-12-17T09:00:00+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Bulharsko vyšetřuje útoky na infrastrukturu",
+        "description": "Úřady řeší podezření na přípravu žhářských útoků v Burgasu a samostatný požár v Sofii. Pro cestovatele zatím nejsou hlášena omezení."
+      },
+      "content": "<p>Bulharské bezpečnostní složky vyšetřují dva oddělené případy spojené s telekomunikační infrastrukturou v Burgasu a Sofii. V Burgasu byl zadržen muž podezřelý z přípravy žhářských útoků, zatímco v Sofii čelí jiný muž obvinění kvůli listopadovému požáru venkovního elektrického rozvaděče. Podle dosud zveřejněných informací není potvrzeno, že spolu oba případy souvisejí.</p>\n<h2>V Burgasu zasahovala policie i bezpečnostní agentura</h2>\n<p>Agentura Novinite uvedla, že čtyřiadvacetiletého ukrajinského občana zadržely 14. prosince v Burgasu útvary ministerstva vnitra společně se Státní agenturou pro národní bezpečnost. Vyšetřovatelé ho podezírají, že sledoval objekty důležité pro dodávky elektřiny a telekomunikační sítě. Mezi prověřovanými místy měla být také 72 metrů vysoká telekomunikační věž BTK, která slouží k přenosu rozhlasového, televizního, datového a mobilního signálu.</p>\n<p>Úřady nyní zjišťují, zda měl podezřelý spolupracovníky a zda mohl být součástí širší sítě. Jde o probíhající vyšetřování a popsané záměry zatím nebyly pravomocně prokázány před soudem.</p>\n<h2>Samostatný případ řeší prokuratura v Sofii</h2>\n<p>Druhé vyšetřování se týká požáru z 29. listopadu ve čtvrti Slavia v Sofii. Obviněný měl podle prokuratury použít hořlavou kapalinu k zapálení venkovního elektrického rozvaděče a poškodit části telekomunikační sítě a další infrastruktury. Policie zahájila trestní řízení 9. prosince a prokuratura připravovala návrh na vazbu.</p>\n<p>Novinite zároveň upozorňuje, že dostupné informace neprokazují spojení sofijského případu s podezřením vyšetřovaným v Burgasu. Také dřívější požár satelitních komunikačních antén u Sofie zůstává podle zdroje bez potvrzené vazby na tyto dva případy.</p>\n<h2>Proč je to důležité pro cestovatele</h2>\n<p>Burgas je hlavní dopravní bránou k jižnímu pobřeží a Sofie největším leteckým i železničním uzlem země. Zpráva se proto týká měst, přes která často cestují také návštěvníci z Česka. Zdroj však neuvádí žádné omezení na letištích, nádražích, silnicích ani plošný výpadek mobilních či datových služeb v souvislosti s těmito případy.</p>\n<p>Pro cestující z toho v tuto chvíli nevyplývá potřeba měnit plán cesty. Rozumné je sledovat běžná oznámení dopravců a místních úřadů, zejména pokud by vyšetřování vedlo k dočasnému uzavření konkrétního místa. Bez potvrzeného varování není důvod události vykládat jako obecné zvýšení rizika pro návštěvníky Bulharska.</p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242116",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121602,
       "type": "post",
       "slug": "nesebar-primorsko-eurovision-2027-turismus",

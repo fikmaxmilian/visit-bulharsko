@@ -1,6 +1,6 @@
 {
   "source": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/publicExportFacebook/index/1002/",
-  "fetchedAt": "2026-12-14T16:04:00.029129+00:00",
+  "fetchedAt": "2026-12-17T08:04:29.326599+00:00",
   "items": [
     {
       "id": "38822",
@@ -10,6 +10,66 @@
       "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38822_0217209602.jpg",
       "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-1-kk-46-m-2-s-vyhledem-na-more-a-verandou-u-bazenu-500-metru-od-plaze-komplex-fortuna-cape-byala/38822?aff=l4todz91fb",
       "location": "Byala",
+      "available": true
+    },
+    {
+      "id": "38752",
+      "title": "Zařízené studio 28 m² s balkonem a západní orientací – komplex Sunny Day 6, Slunečné pobřeží",
+      "price": "39 500 EUR",
+      "priceNum": 39500,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38752_17969466575.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-28-m-2-s-balkonem-a-zapadni-orientaci-komplex-sunny-day-6-slunecne-pobrezi/38752?aff=l4todz91fb",
+      "location": "Slunečné pobřeží",
+      "available": true
+    },
+    {
+      "id": "38751",
+      "title": "Zařízené studio 28 m² s balkonem a výhledem na bazén – komplex Sunny Day 6, Slunečné pobřeží",
+      "price": "37 900 EUR",
+      "priceNum": 37900,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38751_17969466486.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-28-m-2-s-balkonem-a-vyhledem-na-bazen-komplex-sunny-day-6-slunecne-pobrezi/38751?aff=l4todz91fb",
+      "location": "Slunečné pobřeží",
+      "available": true
+    },
+    {
+      "id": "38749",
+      "title": "Dvoupokojový apartmán 64 m² v rezidenční čtvrti Madika – Burgas, Bulharsko",
+      "price": "123 000 EUR",
+      "priceNum": 123000,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38749_17969451547.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/dvoupokojovy-apartman-64-m-2-v-rezidencni-ctvrti-madika-burgas-bulharsko/38749?aff=l4todz91fb",
+      "location": "Burgas",
+      "available": true
+    },
+    {
+      "id": "38747",
+      "title": "Studio 43 m² s výhledem na moře, jen 200 metrů od pláže – komplex Ivet, Sveti Vlas, Bulharsko",
+      "price": "63 425 EUR",
+      "priceNum": 63425,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38747_9928777112.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/studio-43-m-2-s-vyhledem-na-more-jen-200-metru-od-plaze-komplex-ivet-sveti-vlas-bulharsko/38747?aff=l4todz91fb",
+      "location": "Sveti Vlas",
+      "available": true
+    },
+    {
+      "id": "38746",
+      "title": "Dvoupokojový apartmán 65 m² s výhledem na bazén, 500 m. od pláže, komplex Avalon, Slunečné pobřeží",
+      "price": "71 500 EUR",
+      "priceNum": 71500,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38746_17969370418.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/dvoupokojovy-apartman-65-m-2-s-vyhledem-na-bazen-500-m-od-plaze-komplex-avalon-slunecne-pobrezi/38746?aff=l4todz91fb",
+      "location": "Slunečné pobřeží",
+      "available": true
+    },
+    {
+      "id": "38742",
+      "title": "Dvoupokojový apartmán 46 m², jen 500 m. od pláže Cacao Beach, komplex Sun City 2, Slunečné pobřeží",
+      "price": "74 000 EUR",
+      "priceNum": 74000,
+      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38742_9902444325.jpg",
+      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/dvoupokojovy-apartman-46-m-2-jen-500-m-od-plaze-cacao-beach-komplex-sun-city-2-slunecne-pobrezi/38742?aff=l4todz91fb",
+      "location": "Slunečné pobřeží",
       "available": true
     },
     {
@@ -299,66 +359,6 @@
       "priceNum": 70000,
       "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/383266_1795778913.jpg",
       "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/prostorne-studio-48-79-m-2-s-panoramatickym-vyhledem-na-bazen-komplex-dawn-park-slunecne-pobrezi/38326?aff=l4todz91fb",
-      "location": "Slunečné pobřeží",
-      "available": true
-    },
-    {
-      "id": "38200",
-      "title": "Zařízený 1+kk 38 m² v nejvyšším patře, v první linii u pláže – komplex Ipanema Beach, Sveti Vlas",
-      "price": "72 500 EUR",
-      "priceNum": 72500,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38200_17956422626.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-1-kk-38-m-2-v-nejvyssim-patre-v-prvni-linii-u-plaze-komplex-ipanema-beach-sveti-vlas/38200?aff=l4todz91fb",
-      "location": "Sveti Vlas",
-      "available": true
-    },
-    {
-      "id": "38190",
-      "title": "Zařízený apartmán 2+kk 59 m² s panoramatickým výhledem na moře v nejvyšším patře – Triumph Holiday Village, Sveti Vlas",
-      "price": "82 500 EUR",
-      "priceNum": 82500,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38190_17956257271.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-apartman-2-kk-59-m-2-s-panoramatickym-vyhledem-na-more-v-nejvyssim-patre-triumph-holiday-village-sveti-vlas/38190?aff=l4todz91fb",
-      "location": "Sveti Vlas",
-      "available": true
-    },
-    {
-      "id": "38189",
-      "title": "Zařízený apartmán 2+kk po rekonstrukci s terasou – Malkata Vodenitsa, Sveti Vlas",
-      "price": "114 000 EUR",
-      "priceNum": 114000,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38189_17956185297.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-apartman-2-kk-po-rekonstrukci-s-terasou-malkata-vodenitsa-sveti-vlas/38189?aff=l4todz91fb",
-      "location": "Sveti Vlas",
-      "available": true
-    },
-    {
-      "id": "38141",
-      "title": "Zařízené studio 50 m² s velkou terasou, jen 200 metrů od pláže – komplex Green Fort, Sveti Vlas",
-      "price": "67 000 EUR",
-      "priceNum": 67000,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38141_0140539462.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizene-studio-50-m-2-s-velkou-terasou-jen-200-metru-od-plaze-komplex-green-fort-sveti-vlas/38141?aff=l4todz91fb",
-      "location": "Sveti Vlas",
-      "available": true
-    },
-    {
-      "id": "38140",
-      "title": "Zařízený apartmán 2+kk se soukromou zahradou, 200 metrů od pláže – komplex Melia 10, Ravda",
-      "price": "80 000 EUR",
-      "priceNum": 80000,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38140_17955381285.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-apartman-2-kk-se-soukromou-zahradou-200-metru-od-plaze-komplex-melia-10-ravda/38140?aff=l4todz91fb",
-      "location": "Ravda",
-      "available": true
-    },
-    {
-      "id": "38127",
-      "title": "Zařízený 1+kk 38 m² se zasklenou terasou, 400 metrů od pláže – Sole Mar, Slunečné pobřeží",
-      "price": "61 900 EUR",
-      "priceNum": 61900,
-      "img": "https://s1.system.softreal.cz/mojenemovitostumore/softreal/img/uploads/big/38127_9741989778.jpg",
-      "href": "https://www.mojenemovitostumore.cz/nemovitosti/detail/zarizeny-1-kk-38-m-2-se-zasklenou-terasou-400-metru-od-plaze-sole-mar-slunecne-pobrezi/38127?aff=l4todz91fb",
       "location": "Slunečné pobřeží",
       "available": true
     }
