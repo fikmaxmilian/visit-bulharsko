@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026121702,
+      "type": "post",
+      "slug": "bulharsko-otepleni-mlhy-pocasi-17-prosince-2026",
+      "path": "/bulharsko-otepleni-mlhy-pocasi-17-prosince-2026/",
+      "title": "Bulharsko se oteplí až na 12 °C, ráno mohou dopravu komplikovat mlhy",
+      "excerpt": "Ve čtvrtek 17. prosince se v Bulharsku oteplí na 7 až 12 °C. V nížinách, kotlinách a u Černého moře však dopoledne mohou zhoršovat viditelnost mlhy a nízká oblačnost.",
+      "date": "2026-12-17T00:00:00",
+      "modified": "2026-12-17T13:02:00+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Bulharsko se oteplí, ráno pozor na mlhy",
+        "description": "Ve čtvrtek 17. prosince čeká Bulharsko oteplení až na 12 °C. Ranní mlhy mohou omezit viditelnost v nížinách, kotlinách i u Černého moře."
+      },
+      "content": "<p>Bulharsko čeká ve čtvrtek 17. prosince převážně slunečné počasí a citelné oteplení. Nejvyšší denní teploty mají vystoupit na 7 až 12 °C, ráno ale může cestování komplikovat mlha. Horší viditelnost se očekává zejména v nížinách a kotlinách, u černomořského pobřeží se k ní přidá rozsáhlejší nízká oblačnost.</p>\n<h2>Ráno bude místy mrznout</h2>\n<p>Podle předpovědi zveřejněné agenturou Novinite se noční a ranní minima budou pohybovat mezi −4 a 1 °C. Během dne má být na většině území bezvětří nebo jen slabý vítr. Ve východní části země se očekává mírné proudění od jihozápadu. Mlha a nízká oblačnost by se měly před polednem nebo během odpoledne postupně rozpouštět.</p>\n<p>V Sofii má být oblačnosti více než v ostatních regionech, přesto se místy objeví slunce a srážky se neočekávají. Ranní teplota v hlavním městě klesne přibližně na −2 °C, odpoledne vystoupí asi na 7 °C.</p>\n<h2>Na horách bude slunečno</h2>\n<p>Pro horské oblasti předpověď počítá se slunečným počasím. Ve výšce kolem 1 200 metrů může být přibližně 11 °C, ve 2 000 metrech okolo 5 °C. Foukat má mírný severozápadní vítr, který se v nižších polohách horských masivů bude měnit na jihozápadní.</p>\n<p>Na pobřeží Černého moře má dopoledne převládat mlha a nízká oblačnost. Odpoledne se má vyjasňovat, nejvyšší teploty dosáhnou 8 až 9 °C. Moře má být klidné až mírně zvlněné, na stupnici stavu moře se očekává stupeň 1 až 2.</p>\n<h2>Co to znamená pro cestovatele</h2>\n<p>Čeští návštěvníci, kteří vyjíždějí autem brzy ráno, by měli počítat se sníženou viditelností a místy také s teplotami pod bodem mrazu. Opatrnost je vhodná především na vedlejších silnicích, mostech a ve stinných úsecích. Před delší cestou je rozumné zkontrolovat aktuální místní předpověď a dopravní informace, protože mlha se může v jednotlivých regionech držet různě dlouho.</p>\n<p>Pro denní program jsou podmínky příznivější: srážky se neočekávají a po rozpuštění mlhy má na většině území převládat slunce. V horách se ale teploty a stav cest mohou rychle měnit, proto samotná mírná denní teplota nenahrazuje zimní výbavu ani kontrolu podmínek v konkrétním středisku.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://www.novinite.com/view_news.php?id=242113\" target=\"_blank\" rel=\"noopener noreferrer\">Novinite / Sofia News Agency</a></p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242113",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121701,
       "type": "post",
       "slug": "bulharsko-vysetruje-utoky-kriticka-infrastruktura-2026",
