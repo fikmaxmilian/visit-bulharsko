@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:00:35.111216+00:00",
+  "generatedAt": "2026-12-23T08:28:40.464666+00:00",
   "mode": "fast-news-drafts",
   "policy": "External RSS is used only as source material. Publish short Czech own-words fast news with clear travel impact. No FAQ or mandatory image for fast updates.",
   "items": [
@@ -10,21 +10,22 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Two Ukrainian Nationals Investigated in Arson Cases Targeting Critical Infrastructure in Bulgaria",
-      "excerpt": "A 24-year-old Ukrainian citizen has been detained in Burgas on suspicion of preparing arson attacks against critical infrastructure, including the BTK telecommunications tower, while a separate Ukrainian suspect has been",
-      "originalTitle": "Two Ukrainian Nationals Investigated in Arson Cases Targeting Critical Infrastructure in Bulgaria",
-      "originalExcerpt": "A 24-year-old Ukrainian citizen has been detained in Burgas on suspicion of preparing arson attacks against critical infrastructure, including the BTK telecommunications tower, while a separate Ukrainian suspect has been charged with arson for terrorist purposes over a fire that damaged telecommunications infrastructure in Sofia, Bulgarian media reported. The man arrested in Burgas was detained on December 14 in a joint operation by the Interior Ministry and the State Agency for National Security (SANS), following information provided by the Romanian Prosecutor's Office. BNR and BNT reported t",
-      "link": "https://www.novinite.com/view_news.php?id=242116",
-      "published": "2026-12-16T18:12:06+02:00",
-      "guid": "242116",
-      "relevanceScore": 8,
+      "title": "More Than 100,000 Vehicles Expected to Leave Sofia Before Christmas",
+      "excerpt": "More than 100,000 vehicles are expected to leave Sofia on December 23 and 24 as Christmas holiday traffic builds up, Road Infrastructure Agency (RIA) Situation Center Director Miroslav Tsenov said on BNT. During peak per",
+      "originalTitle": "More Than 100,000 Vehicles Expected to Leave Sofia Before Christmas",
+      "originalExcerpt": "More than 100,000 vehicles are expected to leave Sofia on December 23 and 24 as Christmas holiday traffic builds up, Road Infrastructure Agency (RIA) Situation Center Director Miroslav Tsenov said on BNT. During peak periods on the afternoon of December 23 and the morning of December 24, traffic at the city's exits is expected to reach between 2,000 and 3,000 vehicles per hour, Tsenov said. Temporary restrictions on heavy goods vehicles will take effect on major roads across Bulgaria from December 23 to ease congestion on the country's motorways. ...",
+      "link": "https://www.novinite.com/view_news.php?id=242192",
+      "published": "2026-12-22T16:09:00+02:00",
+      "guid": "242192",
+      "relevanceScore": 13,
       "relevanceKeywords": [
         "sofia",
-        "burgas",
-        "fire"
+        "traffic",
+        "road",
+        "holiday"
       ],
       "excludedSignals": [],
-      "editorialAngle": "počasí / bezpečnost",
+      "editorialAngle": "praktická aktualita",
       "fastNewsDraft": {
         "decision": "draft",
         "slug": "",
@@ -34,9 +35,9 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=242116"
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242192"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Two Ukrainian Nationals Investigated in Arson Cases Targeting Critical Infrastructure in Bulgaria\nPodklad: A 24-year-old Ukrainian citizen has been detained in Burgas on suspicion of preparing arson attacks against critical infrastructure, including the BTK telecommunications tower, while a separate Ukrainian suspect has been charged with arson for terrorist purposes over a fire that damaged telecommunications infrastructure in Sofia, Bulgarian media reported. The man arrested in Burgas was detained on December 14 in a joint operation by the Interior Ministry and the State Agency for National Security (SANS), following information provided by the Romanian Prosecutor's Office. BNR and BNT reported t\nOdkaz: https://www.novinite.com/view_news.php?id=242116"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: More Than 100,000 Vehicles Expected to Leave Sofia Before Christmas\nPodklad: More than 100,000 vehicles are expected to leave Sofia on December 23 and 24 as Christmas holiday traffic builds up, Road Infrastructure Agency (RIA) Situation Center Director Miroslav Tsenov said on BNT. During peak periods on the afternoon of December 23 and the morning of December 24, traffic at the city's exits is expected to reach between 2,000 and 3,000 vehicles per hour, Tsenov said. Temporary restrictions on heavy goods vehicles will take effect on major roads across Bulgaria from December 23 to ease congestion on the country's motorways. ...\nOdkaz: https://www.novinite.com/view_news.php?id=242192"
     },
     {
       "source": "Novinite / Sofia News Agency",
@@ -45,21 +46,20 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Bulgarian Prosecutors Reject Criminal Case Over Peevski's €5 Million Flight Payments",
-      "excerpt": "The Sofia City Prosecutor's Office has refused to open pretrial proceedings into allegations that Bulgarian company Spectrum Air financed private flights taken by Movement for Rights and Freedoms (DPS) leader and lawmake",
-      "originalTitle": "Bulgarian Prosecutors Reject Criminal Case Over Peevski's €5 Million Flight Payments",
-      "originalExcerpt": "The Sofia City Prosecutor's Office has refused to open pretrial proceedings into allegations that Bulgarian company Spectrum Air financed private flights taken by Movement for Rights and Freedoms (DPS) leader and lawmaker Delyan Peevski, finding insufficient evidence of a criminal offense, BNR reported. The decision followed a preliminary inquiry launched on September 29 after information was submitted by the Interior Ministry's General Directorate for Combating Organized Crime (GDBOP). The prosecutor's ruling, dated October 30, was disclosed on Wednesday after media reports drew attention to ",
-      "link": "https://www.novinite.com/view_news.php?id=242110",
-      "published": "2026-12-16T15:17:33+02:00",
-      "guid": "242110",
-      "relevanceScore": 15,
+      "title": "Sofia Suspends Blue and Green Zone Parking Fees for Eight Holiday Days",
+      "excerpt": "Sofia's Blue and Green paid parking zones will be free for a total of eight days over the Christmas and New Year holidays, the Centre for Urban Mobility has announced. The first period will cover five consecutive days, f",
+      "originalTitle": "Sofia Suspends Blue and Green Zone Parking Fees for Eight Holiday Days",
+      "originalExcerpt": "Sofia's Blue and Green paid parking zones will be free for a total of eight days over the Christmas and New Year holidays, the Centre for Urban Mobility has announced. The first period will cover five consecutive days, from December 24 through December 28, 2026, inclusive. Parking fees will then be suspended for another three days, from January 1 through January 3, 2027....",
+      "link": "https://www.novinite.com/view_news.php?id=242187",
+      "published": "2026-12-22T11:00:00+02:00",
+      "guid": "242187",
+      "relevanceScore": 8,
       "relevanceKeywords": [
         "sofia",
-        "flight",
-        "flights"
+        "holiday"
       ],
       "excludedSignals": [],
-      "editorialAngle": "doprava / lety",
+      "editorialAngle": "praktická aktualita",
       "fastNewsDraft": {
         "decision": "draft",
         "slug": "",
@@ -69,24 +69,24 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
-        "sourceUrl": "https://www.novinite.com/view_news.php?id=242110"
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242187"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgarian Prosecutors Reject Criminal Case Over Peevski's €5 Million Flight Payments\nPodklad: The Sofia City Prosecutor's Office has refused to open pretrial proceedings into allegations that Bulgarian company Spectrum Air financed private flights taken by Movement for Rights and Freedoms (DPS) leader and lawmaker Delyan Peevski, finding insufficient evidence of a criminal offense, BNR reported. The decision followed a preliminary inquiry launched on September 29 after information was submitted by the Interior Ministry's General Directorate for Combating Organized Crime (GDBOP). The prosecutor's ruling, dated October 30, was disclosed on Wednesday after media reports drew attention to \nOdkaz: https://www.novinite.com/view_news.php?id=242110"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Sofia Suspends Blue and Green Zone Parking Fees for Eight Holiday Days\nPodklad: Sofia's Blue and Green paid parking zones will be free for a total of eight days over the Christmas and New Year holidays, the Centre for Urban Mobility has announced. The first period will cover five consecutive days, from December 24 through December 28, 2026, inclusive. Parking fees will then be suspended for another three days, from January 1 through January 3, 2027....\nOdkaz: https://www.novinite.com/view_news.php?id=242187"
     },
     {
-      "source": "The Sofia Globe",
-      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
       "category": "zpravy-bulharsko",
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Bulgaria’s Pamporovo to open 2026/27 winter season on December 11",
-      "excerpt": "Bulgaria’s mountain resort of Pamporovo will officially open its 2026/2027 winter season on December 11, the resort said. To celebrate",
-      "originalTitle": "Bulgaria’s Pamporovo to open 2026/27 winter season on December 11",
-      "originalExcerpt": "Bulgaria’s mountain resort of Pamporovo will officially open its 2026/2027 winter season on December 11, the resort said. To celebrate",
-      "link": "https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/",
-      "published": "2026-12-10T10:59:42+00:00",
-      "guid": "https://sofiaglobe.com/?p=130211",
+      "title": "Bulgarian Ski Resorts Welcome Early Start to Winter Season",
+      "excerpt": "Pamporovo expects a strong winter season as all its ski runs are open and conditions remain good, while the resort has recorded around 20 minor incidents since the season began on December 11, Dimitar Masurski, head of t",
+      "originalTitle": "Bulgarian Ski Resorts Welcome Early Start to Winter Season",
+      "originalExcerpt": "Pamporovo expects a strong winter season as all its ski runs are open and conditions remain good, while the resort has recorded around 20 minor incidents since the season began on December 11, Dimitar Masurski, head of the Mountain Rescue Service in Pamporovo, said on BNT. The number of accidents handled by mountain rescuers last winter exceeded 400, setting a record. The main reasons were skiers failing to observe safety rules and traveling at excessive speeds, Masurski said. ...",
+      "link": "https://www.novinite.com/view_news.php?id=242180",
+      "published": "2026-12-22T09:10:00+02:00",
+      "guid": "242180",
       "relevanceScore": 10,
       "relevanceKeywords": [
         "pamporovo",
@@ -102,10 +102,47 @@
         "h1": "",
         "excerpt": "",
         "articleHtml": "",
-        "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/"
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242180"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Pamporovo to open 2026/27 winter season on December 11\nPodklad: Bulgaria’s mountain resort of Pamporovo will officially open its 2026/2027 winter season on December 11, the resort said. To celebrate\nOdkaz: https://sofiaglobe.com/2026/12/10/bulgarias-pamporovo-to-open-2026-27-winter-season-on-december-11/"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Bulgarian Ski Resorts Welcome Early Start to Winter Season\nPodklad: Pamporovo expects a strong winter season as all its ski runs are open and conditions remain good, while the resort has recorded around 20 minor incidents since the season began on December 11, Dimitar Masurski, head of the Mountain Rescue Service in Pamporovo, said on BNT. The number of accidents handled by mountain rescuers last winter exceeded 400, setting a record. The main reasons were skiers failing to observe safety rules and traveling at excessive speeds, Masurski said. ...\nOdkaz: https://www.novinite.com/view_news.php?id=242180"
+    },
+    {
+      "source": "Novinite / Sofia News Agency",
+      "sourceUrl": "https://www.novinite.com/services/news_rdf.php",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Orange Weather Alert for Three Bulgarian Regions as Heavy Rain and Winds Approach",
+      "excerpt": "Bulgaria has issued orange weather alerts for three regions and yellow warnings for 16 others ahead of expected heavy rain and strong winds on Tuesday, according to the national weather forecast. The orange, second-level",
+      "originalTitle": "Orange Weather Alert for Three Bulgarian Regions as Heavy Rain and Winds Approach",
+      "originalExcerpt": "Bulgaria has issued orange weather alerts for three regions and yellow warnings for 16 others ahead of expected heavy rain and strong winds on Tuesday, according to the national weather forecast. The orange, second-level warning applies to Blagoevgrad, Smolyan, and Kardzhali regions. Yellow alerts have been declared for parts of Vratsa, Pleven, Lovech, Veliko Tarnovo, Gabrovo, Ruse, Razgrad, Silistra, Dobrich, Targovishte, Shumen, Pazardzhik, Plovdiv, Stara Zagora, Yambol, Haskovo, and Sliven regions. ...",
+      "link": "https://www.novinite.com/view_news.php?id=242179",
+      "published": "2026-12-21T17:00:00+02:00",
+      "guid": "242179",
+      "relevanceScore": 19,
+      "relevanceKeywords": [
+        "plovdiv",
+        "weather",
+        "rain",
+        "warning",
+        "alert"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "počasí / bezpečnost",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: Novinite / Sofia News Agency",
+        "sourceUrl": "https://www.novinite.com/view_news.php?id=242179"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: Novinite / Sofia News Agency\nPůvodní titulek: Orange Weather Alert for Three Bulgarian Regions as Heavy Rain and Winds Approach\nPodklad: Bulgaria has issued orange weather alerts for three regions and yellow warnings for 16 others ahead of expected heavy rain and strong winds on Tuesday, according to the national weather forecast. The orange, second-level warning applies to Blagoevgrad, Smolyan, and Kardzhali regions. Yellow alerts have been declared for parts of Vratsa, Pleven, Lovech, Veliko Tarnovo, Gabrovo, Ruse, Razgrad, Silistra, Dobrich, Targovishte, Shumen, Pazardzhik, Plovdiv, Stara Zagora, Yambol, Haskovo, and Sliven regions. ...\nOdkaz: https://www.novinite.com/view_news.php?id=242179"
     },
     {
       "source": "The Sofia Globe",
@@ -114,13 +151,13 @@
       "language": "en",
       "status": "draft",
       "copyPolicy": "own-words-summary-only",
-      "title": "Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance",
-      "excerpt": "The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi",
-      "originalTitle": "Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance",
-      "originalExcerpt": "The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi",
-      "link": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/",
-      "published": "2026-12-07T15:58:50+00:00",
-      "guid": "https://sofiaglobe.com/?p=130159",
+      "title": "Sofia Airport concessionaire tells airlines to sort out ground handling problems",
+      "excerpt": "The concessionaire of Vassil Levski Sofia Airport, SOF Connect, said on December 21 that it had sent an official letter",
+      "originalTitle": "Sofia Airport concessionaire tells airlines to sort out ground handling problems",
+      "originalExcerpt": "The concessionaire of Vassil Levski Sofia Airport, SOF Connect, said on December 21 that it had sent an official letter",
+      "link": "https://sofiaglobe.com/2026/12/21/sofia-airport-concessionaire-tells-airlines-to-sort-out-ground-handling-problems/",
+      "published": "2026-12-21T14:48:52+00:00",
+      "guid": "https://sofiaglobe.com/?p=130527",
       "relevanceScore": 9,
       "relevanceKeywords": [
         "sofia",
@@ -137,9 +174,148 @@
         "excerpt": "",
         "articleHtml": "",
         "sourceCredit": "Zdroj: The Sofia Globe",
-        "sourceUrl": "https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
+        "sourceUrl": "https://sofiaglobe.com/2026/12/21/sofia-airport-concessionaire-tells-airlines-to-sort-out-ground-handling-problems/"
       },
-      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Transport Minister: Bulgarian state to fine Sofia Airport concessionaire for poor performance\nPodklad: The Bulgarian state is to fine Vassil Levski Sofia Airport’s concessionaire for poor performance under its contract, Transport Minister Georgi\nOdkaz: https://sofiaglobe.com/2026/12/07/transport-minister-bulgarian-state-to-fine-sofia-airport-concessionaire-for-poor-performance/"
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Sofia Airport concessionaire tells airlines to sort out ground handling problems\nPodklad: The concessionaire of Vassil Levski Sofia Airport, SOF Connect, said on December 21 that it had sent an official letter\nOdkaz: https://sofiaglobe.com/2026/12/21/sofia-airport-concessionaire-tells-airlines-to-sort-out-ground-handling-problems/"
+    },
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Bulgaria issues weather warnings over heavy rainfall forecast for December 22",
+      "excerpt": "Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for three districts for December 22 because",
+      "originalTitle": "Bulgaria issues weather warnings over heavy rainfall forecast for December 22",
+      "originalExcerpt": "Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for three districts for December 22 because",
+      "link": "https://sofiaglobe.com/2026/12/21/bulgaria-issues-weather-warnings-over-heavy-rainfall-forecast-for-december-22/",
+      "published": "2026-12-21T11:08:17+00:00",
+      "guid": "https://sofiaglobe.com/?p=130522",
+      "relevanceScore": 10,
+      "relevanceKeywords": [
+        "weather",
+        "warning"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "počasí / bezpečnost",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/12/21/bulgaria-issues-weather-warnings-over-heavy-rainfall-forecast-for-december-22/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria issues weather warnings over heavy rainfall forecast for December 22\nPodklad: Bulgaria’s national meteorological bureau has issued the Code Orange warning of dangerous weather for three districts for December 22 because\nOdkaz: https://sofiaglobe.com/2026/12/21/bulgaria-issues-weather-warnings-over-heavy-rainfall-forecast-for-december-22/"
+    },
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Bulgaria’s Transport Minister orders probe into Sofia Airport concessionaire, ground handlers: ‘Operational incompetence’",
+      "excerpt": "Transport Minister Georgi Peev has ordered an inspection of the activities of the concessionaire of Vassil Levski Sofia Airport and",
+      "originalTitle": "Bulgaria’s Transport Minister orders probe into Sofia Airport concessionaire, ground handlers: ‘Operational incompetence’",
+      "originalExcerpt": "Transport Minister Georgi Peev has ordered an inspection of the activities of the concessionaire of Vassil Levski Sofia Airport and",
+      "link": "https://sofiaglobe.com/2026/12/19/bulgarias-transport-minister-orders-probe-into-sofia-airport-concessionaire-ground-handlers-operational-incompetence/",
+      "published": "2026-12-19T13:10:38+00:00",
+      "guid": "https://sofiaglobe.com/?p=130507",
+      "relevanceScore": 9,
+      "relevanceKeywords": [
+        "sofia",
+        "airport"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "doprava / lety",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/12/19/bulgarias-transport-minister-orders-probe-into-sofia-airport-concessionaire-ground-handlers-operational-incompetence/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Transport Minister orders probe into Sofia Airport concessionaire, ground handlers: ‘Operational incompetence’\nPodklad: Transport Minister Georgi Peev has ordered an inspection of the activities of the concessionaire of Vassil Levski Sofia Airport and\nOdkaz: https://sofiaglobe.com/2026/12/19/bulgarias-transport-minister-orders-probe-into-sofia-airport-concessionaire-ground-handlers-operational-incompetence/"
+    },
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "Bulgaria’s Bansko and Borovets resorts officially open their 2026/27 skiing seasons",
+      "excerpt": "Bulgaria’s mountain resorts of Borovets and Bansko officially opened their 2026/27 skiing and snowboarding seasons on December 19, though favourable",
+      "originalTitle": "Bulgaria’s Bansko and Borovets resorts officially open their 2026/27 skiing seasons",
+      "originalExcerpt": "Bulgaria’s mountain resorts of Borovets and Bansko officially opened their 2026/27 skiing and snowboarding seasons on December 19, though favourable",
+      "link": "https://sofiaglobe.com/2026/12/19/bulgarias-bansko-and-borovets-resorts-officially-open-their-2026-27-skiing-seasons/",
+      "published": "2026-12-19T10:31:05+00:00",
+      "guid": "https://sofiaglobe.com/?p=130468",
+      "relevanceScore": 10,
+      "relevanceKeywords": [
+        "bansko",
+        "borovets"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "praktická aktualita",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/12/19/bulgarias-bansko-and-borovets-resorts-officially-open-their-2026-27-skiing-seasons/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: Bulgaria’s Bansko and Borovets resorts officially open their 2026/27 skiing seasons\nPodklad: Bulgaria’s mountain resorts of Borovets and Bansko officially opened their 2026/27 skiing and snowboarding seasons on December 19, though favourable\nOdkaz: https://sofiaglobe.com/2026/12/19/bulgarias-bansko-and-borovets-resorts-officially-open-their-2026-27-skiing-seasons/"
+    },
+    {
+      "source": "The Sofia Globe",
+      "sourceUrl": "https://sofiaglobe.com/feed/",
+      "category": "zpravy-bulharsko",
+      "language": "en",
+      "status": "draft",
+      "copyPolicy": "own-words-summary-only",
+      "title": "New flight delays at Bulgaria’s Sofia Airport amid fog and ground handling problems",
+      "excerpt": "December 19 again saw delays in flights taking off from Bulgaria’s Vassil Levski Sofia Airport amid thick fog and problems",
+      "originalTitle": "New flight delays at Bulgaria’s Sofia Airport amid fog and ground handling problems",
+      "originalExcerpt": "December 19 again saw delays in flights taking off from Bulgaria’s Vassil Levski Sofia Airport amid thick fog and problems",
+      "link": "https://sofiaglobe.com/2026/12/19/new-flight-delays-at-bulgarias-sofia-airport-amid-fog-and-ground-handling-problems/",
+      "published": "2026-12-19T10:05:31+00:00",
+      "guid": "https://sofiaglobe.com/?p=130465",
+      "relevanceScore": 26,
+      "relevanceKeywords": [
+        "sofia",
+        "airport",
+        "flight",
+        "flights",
+        "delays"
+      ],
+      "excludedSignals": [],
+      "editorialAngle": "doprava / lety",
+      "fastNewsDraft": {
+        "decision": "draft",
+        "slug": "",
+        "seoTitle": "",
+        "metaDescription": "",
+        "h1": "",
+        "excerpt": "",
+        "articleHtml": "",
+        "sourceCredit": "Zdroj: The Sofia Globe",
+        "sourceUrl": "https://sofiaglobe.com/2026/12/19/new-flight-delays-at-bulgarias-sofia-airport-amid-fog-and-ground-handling-problems/"
+      },
+      "rewritePrompt": "Vytvoř z podkladu vlastní českou rychlou zprávu pro Visit Bulharsko. Nekopíruj formulace ze zdroje a nepřekládej větu po větě. Piš vlastními slovy, věcně a stručně. Zaměř se jen na dopad pro české cestovatele, turistické lokality, dopravu, počasí, bezpečnost, pobřeží nebo pravidla cestování. Pokud zpráva nemá jasný cestovatelský dopad, označ ji jako NEPUBLIKOVAT. FAQ ani obrázek nevytvářej — jde o rychlou aktuální zprávu.\n\nPovinný výstup ve struktuře JSON:\n{\n  \"decision\": \"publish|skip\",\n  \"slug\": \"kratky-url-slug\",\n  \"seoTitle\": \"max 60 znaků\",\n  \"metaDescription\": \"max 155 znaků\",\n  \"h1\": \"český titulek\",\n  \"excerpt\": \"1–2 věty pro homepage\",\n  \"articleHtml\": \"rychlá zpráva 180–350 slov: úvod + Co se stalo + Co to znamená pro cestovatele\",\n  \"sourceCredit\": \"Zdroj: název média\",\n  \"sourceUrl\": \"původní URL\"\n}\n\nObsahová pravidla: žádné FAQ, žádný povinný obrázek, žádná výplň. Musí být jasné, proč je zpráva relevantní pro cestování.\n\nZdroj: The Sofia Globe\nPůvodní titulek: New flight delays at Bulgaria’s Sofia Airport amid fog and ground handling problems\nPodklad: December 19 again saw delays in flights taking off from Bulgaria’s Vassil Levski Sofia Airport amid thick fog and problems\nOdkaz: https://sofiaglobe.com/2026/12/19/new-flight-delays-at-bulgarias-sofia-airport-amid-fog-and-ground-handling-problems/"
     }
   ],
   "errors": []

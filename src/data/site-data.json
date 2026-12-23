@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": 2026122301,
+      "type": "post",
+      "slug": "vanocni-provoz-sofie-dalnice-prosinec-2026",
+      "path": "/vanocni-provoz-sofie-dalnice-prosinec-2026/",
+      "title": "Ze Sofie před Vánoci vyjede přes 100 tisíc aut, omezení čeká kamiony",
+      "excerpt": "Na výjezdech ze Sofie se 23. a 24. prosince očekává silný vánoční provoz. Na dálnicích Trakia, Hemus a Struma budou dočasně omezeny kamiony.",
+      "date": "2026-12-23T00:00:00",
+      "modified": "2026-12-23T09:29:21+01:00",
+      "status": "publish",
+      "categories": [
+        {
+          "id": 22,
+          "name": "Zpravodajství",
+          "slug": "zpravy-bulharsko",
+          "link": "https://visitbulharsko.cz/category/zpravy-bulharsko/"
+        }
+      ],
+      "seo": {
+        "title": "Vánoční provoz u Sofie: čeká se přes 100 tisíc aut",
+        "description": "Ze Sofie má před Vánoci vyjet přes 100 tisíc aut. Řidiče čeká hustý provoz a dočasná omezení kamionů na hlavních bulharských dálnicích."
+      },
+      "content": "<p>Řidiči v Bulharsku musí 23. a 24. prosince počítat se silným vánočním provozem. Ze Sofie má během dvou dnů odjet více než 100 tisíc vozidel a největší nápor se očekává na výjezdech z hlavního města a na dálnicích Trakia, Hemus a Struma. Bulharská silniční agentura proto zavádí dočasná omezení pro těžká nákladní vozidla a na vybraných úsecích upraví vedení provozu.</p>\n<h2>Největší nápor přijde odpoledne a ráno</h2>\n<p>Podle ředitele situačního centra bulharské Agentury silniční infrastruktury Miroslava Cenkova může na výjezdech ze Sofie projet ve špičce 2 000 až 3 000 vozidel za hodinu. Kritickým obdobím má být odpoledne 23. prosince a dopoledne 24. prosince.</p>\n<p>Kamiony budou na hlavních tazích omezeny 23. prosince od 15 do 20 hodin a 24. prosince od 9 do 12 hodin. Opatření se týká zejména dopravy směřující ze Sofie po dálnicích Hemus, Trakia a Struma. Další omezení těžkých vozidel se plánuje na silnici I-1 mezi křižovatkami Simitli a Kresna před napojením na dálnici Struma.</p>\n<h2>Silný návratový provoz se čeká 28. prosince</h2>\n<p>Zvýšená intenzita dopravy má pokračovat také v pondělí 28. prosince, kdy se lidé budou po svátcích vracet do Sofie. Omezení pro kamiony má v tento den platit od 12 do 20 hodin. Silničáři zároveň uvedli, že havarijní opravy dokončili 22. prosince, takže od následujícího dne by neměly cestu komplikovat uzavírky související s těmito pracemi.</p>\n<p>Na výjezdech ze Sofie bude podle potřeby využito reverzní vedení provozu, které dočasně přidá kapacitu vytíženému směru. Podobná úprava je připravena také na trase mezi Simitli a Kresnou.</p>\n<h2>Co to znamená pro české cestovatele</h2>\n<p>Češi, kteří přes svátky jedou autem ze Sofie nebo pokračují na jih k Bansku, řecké hranici či na východ po dálnici Trakia, by si měli nechat časovou rezervu. Nejvíce se vyplatí vyhnout uvedeným špičkám a před odjezdem zkontrolovat aktuální stav trasy.</p>\n<p>Silniční agentura upozorňuje také na nepříznivé počasí a mlhu. Řidiči mají sledovat proměnné dopravní značky; jen na dálnici Trakia funguje 17 elektronických informačních tabulí. Zobrazená omezení jsou závazná a mohou se měnit podle aktuální hustoty provozu a viditelnosti.</p>\n<p><strong>Zdroj:</strong> <a href=\"https://www.novinite.com/view_news.php?id=242192\" rel=\"nofollow noopener\" target=\"_blank\">Novinite / Sofia News Agency</a></p>",
+      "sourceUrl": "https://www.novinite.com/view_news.php?id=242192",
+      "noImage": true,
+      "postFormat": "quick-news",
+      "reading_minutes": 3
+    },
+    {
       "id": 2026121702,
       "type": "post",
       "slug": "bulharsko-otepleni-mlhy-pocasi-17-prosince-2026",
